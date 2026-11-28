@@ -20,15 +20,18 @@ Vi kaller $n$ for **indeksen** til det $n$-te leddet $a_n$. Fordi det er tungvin
 Merk at det naturligvis er lov å bruke andre bokstaver enn $n$. Vi kan like gjerne bruke $m$ eller $k$ når vi skriver følgen.
 
 
-:::::::::::::::{summary} Følger
-En følge $\{a_n\}$ er en ordnet liste med tall som følger et bestemt mønster. Det $n$-te leddet i en følge skriver vi som $a_n$, og skriver følgen som
+:::::::::::::::{summary} Definisjon: Følge
+En følge $\{a_n\}$ er en ordnet liste med tall. Det $n$-te leddet i en følge skriver vi som $a_n$, og skriver følgen som
 
 $$
-a_1, \, a_2, \, a_3, \, \ldots,
+\{a_n\} = a_1, \, a_2, \, a_3, \, \ldots
 $$
 
 Dersom følgen har $N$ ledd, så skriver vi noen ganger $\{a_n\}_{n=1}^N$ for å angi at indeksen går fra $n = 1$ til $n = N$.
 
+$$
+\{a_n\}_{n=1}^N  = a_1, a_2, a_3, \ldots, a_N
+$$
 
 
 :::::::::::::::
@@ -52,7 +55,7 @@ columns: 6
 **Partallene**
 ^^^
 $$
-\{2n\} = 2, 4, 6, 8, 10, \ldots, 
+\{2n\} = 2, 4, 6, 8, 10, \ldots
 $$
 
 ::::::
@@ -64,7 +67,7 @@ columns: 6
 **Oddetallene**
 ^^^
 $$
-\{2m - 1\} = 1, 3, 5, 7, 9, \ldots,
+\{2m - 1\} = 1, 3, 5, 7, 9, \ldots
 $$
 
 ::::::
@@ -77,7 +80,7 @@ columns: 6
 **Kvadrattallene**
 ^^^
 $$
-\{k^2\} = 1, 4, 9, 16, 25, \ldots,
+\{k^2\} = 1, 4, 9, 16, 25, \ldots
 $$
 
 ::::::
@@ -163,7 +166,7 @@ Vi regner ut verdiene i følgen for $n = 1, 2, 3, 4, 5$
 
 :::{table}
 width: 50%
-labels: $n$, $a_n = 2n - 1$
+labels: $n$, $a_n = 2n + 3$
 $1$, $2 \cdot 1 + 3 = 5$
 $2$, $2 \cdot 2 + 3 = 7$
 $3$, $2 \cdot 3 + 3 = 9$
@@ -176,8 +179,6 @@ Altså er de fem første leddene i følgen gitt ved
 $$
 5, 7, 9, 11, 13
 $$
-
-som er de fem første oddetallene.
 
 
 ::::
