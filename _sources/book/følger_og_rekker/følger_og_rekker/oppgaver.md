@@ -632,7 +632,7 @@ S &= 100 + 99 + 98 + \ldots + 3 + 2 + 1
 \end{align*}
 $$
 
-Herfra gjorde han et lurt grep som gjorde at han kunne bestemme $S$ med en likning.
+Herfra brukte han et lurt grep som gjorde at han kunne bestemme $S$ med en likning.
 
 :::::::::::::{part} a
 Bruk strategien til Gauss til å finne verdien til $S$.
