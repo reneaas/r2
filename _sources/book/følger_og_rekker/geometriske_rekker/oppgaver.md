@@ -1217,7 +1217,7 @@ layout: sidebar
 
 Anna skal sette inn penger på en sparekonto som gir $3\%$ rente per år. 
 
-Hun satt inn sitt første beløp på $30~000$ kr $1.januar 2026$. Hun setter inn $30~000$ kr på starten av hvert år.
+Hun satt inn sitt første beløp på $30~000$ kr 1.januar 2026. Hun setter inn $30~000$ kr på starten av hvert år.
 
 Hvor stort er sparebeløpet til Anna 31. desember 2035?
 
@@ -1315,76 +1315,3 @@ Altså finner vi at terminbeløpet Anna må betale er omtrent $173764.5~\mathrm{
 
 :::::::::::::::
 
-
-
----
-
-
-
-:::::::::::::::{exercise} Oppgave 11
-
-:::{plot}
-nocache:
-align: right
-fontsize: 24
-width: 350px
-def: f(t) = 120 * (1/3)**t
-curve: t, f(t), (0, 1), blue
-curve: t, f(t) + f(t - 1), (1, 2), blue
-curve: t, f(t) + f(t - 1) + f(t - 2), (2, 3), blue
-curve: t, f(t) + f(t - 1) + f(t - 2) + f(t - 3), (3, 4), blue
-curve: t, f(t) + f(t - 1) + f(t - 2) + f(t - 3) + f(t - 4), (4, 5), blue
-curve: t, f(t) + f(t - 1) + f(t - 2) + f(t - 3) + f(t - 4) + f(t - 5), (5, 6), blue
-curve: t, f(t) + f(t - 1) + f(t - 2) + f(t - 3) + f(t - 4) + f(t - 5) + f(t - 6), (6, 7), blue
-curve: t, f(t) + f(t - 1) + f(t - 2) + f(t - 3) + f(t - 4) + f(t - 5) + f(t - 6) + f(t - 7), (7, 8), blue
-xmin: 0
-xmax: 8
-ymin: 0
-ymax: 220
-ystep: 20
-xlabel: $t$/dager
-ylabel: $K$/mg
-:::
-
-
-En pasient tar et medikament med én dose hver dag. 
-
-Grafen til høyre viser konsentrasjon i blodet $K$ i mg av medikamentet etter $t$ dager. 
-
-Medikamentet brytes ned med en fast prosent per dag og pasienten tar en dose hver dag over lang tid.
-
-Finn en eksakt verdi for den største mulige konsentrasjonen av medikamentet som pasienten kommer til å ha i blodet over lang tid.
-
-
-:::::{answer}
-$$
-180~\mathrm{mg}
-$$
-
-
-::::{solution}
-Fra grafen ser vi at startverdien til konsentrasjonen er $K_1 = 120$. Samtidig ser vi at $K_2 = 40$. Det betyr at kvotienten i rekka er 
-
-$$
-k = \dfrac{K_2}{K_1} = \dfrac{40}{120} = \dfrac{1}{3}
-$$
-
-Den største mulige konsentrasjonen av medikamentet i blodet over lang tid vil være gitt ved verdien den uendelige geometriske rekka nedenfor konvergerer mot:
-
-$$
-120 + 40 + 40/3 + 40/9 + \ldots
-$$
-
-Denne er gitt ved 
-
-$$
-K = \dfrac{K_1}{1 - k} = \dfrac{120}{1 - 1/3} = \dfrac{120}{2/3} = 120 \cdot \dfrac{3}{2} = 180
-$$
-
-Altså vil pasienten maksimalt ha $180~\mathrm{mg}$ medikament i blodet over lang tid.
-::::
-
-
-:::::
-
-:::::::::::::::

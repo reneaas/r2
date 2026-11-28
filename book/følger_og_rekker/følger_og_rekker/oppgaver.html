@@ -319,6 +319,8 @@
     <link rel="icon" href="../../../_static/favicon.ico"/>
     <link rel="index" title="Index" href="../../../genindex.html" />
     <link rel="search" title="Search" href="../../../search.html" />
+    <link rel="next" title="Oppgavesamling: Romgeometri" href="../../oppgavesamling/romgeometri.html" />
+    <link rel="prev" title="13. Følger og rekker" href="teori.html" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="norwegian"/>
@@ -418,8 +420,6 @@
       
       
       
-        
-      
       <div class="bd-sidebar-primary bd-sidebar">
         
 
@@ -514,6 +514,13 @@
 </ul>
 </details></li>
 <li class="toctree-l1"><a class="reference internal" href="../../trigonometri/sammendrag/teori.html">12. Sammendrag</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">III. Følger og rekker</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1 current active has-children"><a class="reference internal" href="teori.html">13. Følger og rekker</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
+<li class="toctree-l2 current active"><a class="current reference internal" href="#">Oppgaver</a></li>
+</ul>
+</details></li>
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Oppgavesamlinger</span></p>
 <ul class="nav bd-sidenav">
@@ -687,6 +694,7 @@ document.write(`
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#exercise-Oppgave-4">Oppgave 4</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#exercise-Oppgave-5">Oppgave 5</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#exercise-Oppgave-6">Oppgave 6</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#exercise-Oppgave-7">Oppgave 7</a></li>
 </ul>
             </nav>
         </div>
@@ -703,24 +711,35 @@ document.write(`
 <section class="exercise-section" id="exercise-Oppgave-1">
 <h2>Oppgave 1<a class="headerlink" href="#exercise-Oppgave-1" title="Link to this heading">#</a></h2>
 <div class="exercise-body docutils container">
-<p>En tallfølge <span class="math notranslate nohighlight">\(\{a_n\}\)</span> er gitt ved</p>
-<div class="math notranslate nohighlight">
-\[
-1, 4, 8, 16, 32, 64, 128.
-\]</div>
 <div class="part part-open docutils container">
 <div class="part-header docutils container">
 <div class="part-label docutils container">
 a)</div>
 <button class="part-toggle" data-open="Skjul oppgaven" data-closed="Vis oppgaven">Skjul oppgaven</button></div>
 <div class="part-body docutils container">
-<p>Bestem <span class="math notranslate nohighlight">\(a_4\)</span>.</p>
+<p>Følgen <span class="math notranslate nohighlight">\(\{a_n\}\)</span> er gitt ved</p>
+<div class="math notranslate nohighlight">
+\[
+a_n = 2^{n + 1} \qfor n \in \natural
+\]</div>
+<p>Finn de 5 første leddene i følgen.</p>
 <div class="answer-2 docutils container">
 <button class="answer-2-toggle" aria-expanded="false" data-label="Vis fasit">Vis fasit</button><div class="answer-2-content docutils container">
 <div class="math notranslate nohighlight">
 \[
-a_4 = 16
+4, 8, 16, 32, 64
 \]</div>
+<div class="solution-2 docutils container">
+<button class="solution-2-toggle" aria-expanded="false" data-label="Vis løsningsforslag">Vis løsningsforslag</button><div class="solution-2-content docutils container">
+<div class="munchboka-table-container docutils container">
+<div class="munchboka-table-frame munchboka-table-frame--align-center" style="width: 60%;"><div class="munchboka-table-scroll"><table class="munchboka-table" data-katex="true"><thead><tr><th scope="col" class="munchboka-table-label munchboka-table-align-center">$n$</th><th scope="col" class="munchboka-table-label munchboka-table-align-center">$a_n = 2^{n + 1}$</th></tr></thead><tbody><tr><td class="munchboka-table-align-center">$1$</td><td class="munchboka-table-align-center">$2^{1 + 1} = 4$</td></tr><tr><td class="munchboka-table-align-center">$2$</td><td class="munchboka-table-align-center">$2^{2 + 1} = 8$</td></tr><tr><td class="munchboka-table-align-center">$3$</td><td class="munchboka-table-align-center">$2^{3 + 1} = 16$</td></tr><tr><td class="munchboka-table-align-center">$4$</td><td class="munchboka-table-align-center">$2^{4 + 1} = 32$</td></tr><tr><td class="munchboka-table-align-center">$5$</td><td class="munchboka-table-align-center">$2^{5 + 1} = 64$</td></tr></tbody></table></div></div></div>
+<p>Dermed er de fem første leddene i følgen</p>
+<div class="math notranslate nohighlight">
+\[
+4, 8, 16, 32, 64
+\]</div>
+</div>
+</div>
 </div>
 </div>
 </div>
@@ -731,13 +750,62 @@ a_4 = 16
 b)</div>
 <button class="part-toggle" data-open="Skjul oppgaven" data-closed="Vis oppgaven">Skjul oppgaven</button></div>
 <div class="part-body docutils container">
-<p>Finn <span class="math notranslate nohighlight">\(a_2 + a_3 + a_4\)</span>.</p>
+<p>Følgen <span class="math notranslate nohighlight">\(\{b_m\}\)</span> er gitt ved</p>
+<div class="math notranslate nohighlight">
+\[
+b_m = \dfrac{1}{m + 1} \qfor m \in \natural
+\]</div>
+<p>Finn de 5 første leddene i følgen.</p>
 <div class="answer-2 docutils container">
 <button class="answer-2-toggle" aria-expanded="false" data-label="Vis fasit">Vis fasit</button><div class="answer-2-content docutils container">
 <div class="math notranslate nohighlight">
 \[
-a_2 + a_3 + a_4 = 28
+\dfrac{1}{2}, \dfrac{1}{3}, \dfrac{1}{4}, \dfrac{1}{5}, \dfrac{1}{6}
 \]</div>
+<div class="solution-2 docutils container">
+<button class="solution-2-toggle" aria-expanded="false" data-label="Vis løsningsforslag">Vis løsningsforslag</button><div class="solution-2-content docutils container">
+<div class="munchboka-table-container docutils container">
+<div class="munchboka-table-frame munchboka-table-frame--align-center" style="width: 60%;"><div class="munchboka-table-scroll"><table class="munchboka-table" data-katex="true"><thead><tr><th scope="col" class="munchboka-table-label munchboka-table-align-center">$m$</th><th scope="col" class="munchboka-table-label munchboka-table-align-center">$b_m = \dfrac{1}{m + 1}$</th></tr></thead><tbody><tr><td class="munchboka-table-align-center">$1$</td><td class="munchboka-table-align-center">$\dfrac{1}{1 + 1} = \dfrac{1}{2}$</td></tr><tr><td class="munchboka-table-align-center">$2$</td><td class="munchboka-table-align-center">$\dfrac{1}{2 + 1} = \dfrac{1}{3}$</td></tr><tr><td class="munchboka-table-align-center">$3$</td><td class="munchboka-table-align-center">$\dfrac{1}{3 + 1} = \dfrac{1}{4}$</td></tr><tr><td class="munchboka-table-align-center">$4$</td><td class="munchboka-table-align-center">$\dfrac{1}{4 + 1} = \dfrac{1}{5}$</td></tr><tr><td class="munchboka-table-align-center">$5$</td><td class="munchboka-table-align-center">$\dfrac{1}{5 + 1} = \dfrac{1}{6}$</td></tr></tbody></table></div></div></div>
+<p>Altså er de fem første leddene i følgen</p>
+<div class="math notranslate nohighlight">
+\[
+\dfrac{1}{2}, \dfrac{1}{3}, \dfrac{1}{4}, \dfrac{1}{5}, \dfrac{1}{6}
+\]</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="part part-open docutils container">
+<div class="part-header docutils container">
+<div class="part-label docutils container">
+c)</div>
+<button class="part-toggle" data-open="Skjul oppgaven" data-closed="Vis oppgaven">Skjul oppgaven</button></div>
+<div class="part-body docutils container">
+<p>Følgen <span class="math notranslate nohighlight">\(\{c_k\}\)</span> er gitt ved</p>
+<div class="math notranslate nohighlight">
+\[
+c_k = (k - 2)^2 \qfor k \in \natural
+\]</div>
+<p>Finn de 5 første leddene i følgen.</p>
+<div class="answer-2 docutils container">
+<button class="answer-2-toggle" aria-expanded="false" data-label="Vis fasit">Vis fasit</button><div class="answer-2-content docutils container">
+<div class="math notranslate nohighlight">
+\[
+1, 0, 1, 4, 9
+\]</div>
+<div class="solution-2 docutils container">
+<button class="solution-2-toggle" aria-expanded="false" data-label="Vis løsningsforslag">Vis løsningsforslag</button><div class="solution-2-content docutils container">
+<div class="munchboka-table-container docutils container">
+<div class="munchboka-table-frame munchboka-table-frame--align-center" style="width: 60%;"><div class="munchboka-table-scroll"><table class="munchboka-table" data-katex="true"><thead><tr><th scope="col" class="munchboka-table-label munchboka-table-align-center">$k$</th><th scope="col" class="munchboka-table-label munchboka-table-align-center">$c_k = (k - 2)^2$</th></tr></thead><tbody><tr><td class="munchboka-table-align-center">$1$</td><td class="munchboka-table-align-center">$(1 - 2)^2 = 1$</td></tr><tr><td class="munchboka-table-align-center">$2$</td><td class="munchboka-table-align-center">$(2 - 2)^2 = 0$</td></tr><tr><td class="munchboka-table-align-center">$3$</td><td class="munchboka-table-align-center">$(3 - 2)^2 = 1$</td></tr><tr><td class="munchboka-table-align-center">$4$</td><td class="munchboka-table-align-center">$(4 - 2)^2 = 4$</td></tr><tr><td class="munchboka-table-align-center">$5$</td><td class="munchboka-table-align-center">$(5 - 2)^2 = 9$</td></tr></tbody></table></div></div></div>
+<p>Altså er de fem første leddene i følgen</p>
+<div class="math notranslate nohighlight">
+\[
+1, 0, 1, 4, 9
+\]</div>
+</div>
+</div>
 </div>
 </div>
 </div>
@@ -748,32 +816,154 @@ a_2 + a_3 + a_4 = 28
 <section class="exercise-section" id="exercise-Oppgave-2">
 <h2>Oppgave 2<a class="headerlink" href="#exercise-Oppgave-2" title="Link to this heading">#</a></h2>
 <div class="exercise-body docutils container">
-<p>Regn ut summene nedenfor.</p>
 <div class="part part-open docutils container">
 <div class="part-header docutils container">
 <div class="part-label docutils container">
 a)</div>
 <button class="part-toggle" data-open="Skjul oppgaven" data-closed="Vis oppgaven">Skjul oppgaven</button></div>
 <div class="part-body docutils container">
+<p>En følge <span class="math notranslate nohighlight">\(\{a_n\}\)</span> er gitt ved</p>
 <div class="math notranslate nohighlight">
 \[
-\sum_{n = 1}^5 (2n + 1)
+a_{n + 1} = 3a_n + 2 \qfor n \in \natural \qder a_1 = 2
 \]</div>
+<p>Bestem de 5 første leddene i følgen.</p>
 <div class="answer-2 docutils container">
 <button class="answer-2-toggle" aria-expanded="false" data-label="Vis fasit">Vis fasit</button><div class="answer-2-content docutils container">
 <div class="math notranslate nohighlight">
 \[
-\sum_{n = 1}^5 (2n + 1) = 35
+2, 8, 26, 80, 242
+\]</div>
+<div class="solution-2 docutils container">
+<button class="solution-2-toggle" aria-expanded="false" data-label="Vis løsningsforslag">Vis løsningsforslag</button><div class="solution-2-content docutils container">
+<div class="munchboka-table-container docutils container">
+<div class="munchboka-table-frame munchboka-table-frame--align-center" style="width: 60%;"><div class="munchboka-table-scroll"><table class="munchboka-table" data-katex="true"><thead><tr><th scope="col" class="munchboka-table-label munchboka-table-align-center">$n$</th><th scope="col" class="munchboka-table-label munchboka-table-align-center">$a_n$</th><th scope="col" class="munchboka-table-label munchboka-table-align-center">$a_{n + 1} = 3a_n + 2$</th></tr></thead><tbody><tr><td class="munchboka-table-align-center">$1$</td><td class="munchboka-table-align-center">$2$</td><td class="munchboka-table-align-center">$a_2 = 3\cdot 2 + 2 = 8$</td></tr><tr><td class="munchboka-table-align-center">$2$</td><td class="munchboka-table-align-center">$8$</td><td class="munchboka-table-align-center">$a_3 = 3\cdot 8 + 2 = 26$</td></tr><tr><td class="munchboka-table-align-center">$3$</td><td class="munchboka-table-align-center">$26$</td><td class="munchboka-table-align-center">$a_4 = 3\cdot 26 + 2 = 80$</td></tr><tr><td class="munchboka-table-align-center">$4$</td><td class="munchboka-table-align-center">$80$</td><td class="munchboka-table-align-center">$a_5 = 3\cdot 80 + 2 = 242$</td></tr></tbody></table></div></div></div>
+<p>Dermed er de fem første leddene i følgen</p>
+<div class="math notranslate nohighlight">
+\[
+2, 8, 26, 80, 242
+\]</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="part part-open docutils container">
+<div class="part-header docutils container">
+<div class="part-label docutils container">
+b)</div>
+<button class="part-toggle" data-open="Skjul oppgaven" data-closed="Vis oppgaven">Skjul oppgaven</button></div>
+<div class="part-body docutils container">
+<p>En følge <span class="math notranslate nohighlight">\(\{b_m\}\)</span> er gitt ved</p>
+<div class="math notranslate nohighlight">
+\[
+b_{m + 1} = \dfrac{b_m}{2} \qfor m \in \natural \qder b_1 = 400
+\]</div>
+<p>Bestem de 5 første leddene i følgen.</p>
+<div class="answer-2 docutils container">
+<button class="answer-2-toggle" aria-expanded="false" data-label="Vis fasit">Vis fasit</button><div class="answer-2-content docutils container">
+<div class="math notranslate nohighlight">
+\[
+400, 200, 100, 50, 25
+\]</div>
+<div class="solution-2 docutils container">
+<button class="solution-2-toggle" aria-expanded="false" data-label="Vis løsningsforslag">Vis løsningsforslag</button><div class="solution-2-content docutils container">
+<div class="munchboka-table-container docutils container">
+<div class="munchboka-table-frame munchboka-table-frame--align-center" style="width: 60%;"><div class="munchboka-table-scroll"><table class="munchboka-table" data-katex="true"><thead><tr><th scope="col" class="munchboka-table-label munchboka-table-align-center">$m$</th><th scope="col" class="munchboka-table-label munchboka-table-align-center">$b_m$</th><th scope="col" class="munchboka-table-label munchboka-table-align-center">$b_{m + 1} = \dfrac{b_m}{2}$</th></tr></thead><tbody><tr><td class="munchboka-table-align-center">$1$</td><td class="munchboka-table-align-center">$400$</td><td class="munchboka-table-align-center">$b_2 = \dfrac{400}{2} = 200$</td></tr><tr><td class="munchboka-table-align-center">$2$</td><td class="munchboka-table-align-center">$200$</td><td class="munchboka-table-align-center">$b_3 = \dfrac{200}{2} = 100$</td></tr><tr><td class="munchboka-table-align-center">$3$</td><td class="munchboka-table-align-center">$100$</td><td class="munchboka-table-align-center">$b_4 = \dfrac{100}{2} = 50$</td></tr><tr><td class="munchboka-table-align-center">$4$</td><td class="munchboka-table-align-center">$50$</td><td class="munchboka-table-align-center">$b_5 = \dfrac{50}{2} = 25$</td></tr></tbody></table></div></div></div>
+<p>Dermed er de fem første leddene i følgen</p>
+<div class="math notranslate nohighlight">
+\[
+400, 200, 100, 50, 25
+\]</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="part part-open docutils container">
+<div class="part-header docutils container">
+<div class="part-label docutils container">
+c)</div>
+<button class="part-toggle" data-open="Skjul oppgaven" data-closed="Vis oppgaven">Skjul oppgaven</button></div>
+<div class="part-body docutils container">
+<p>En følge <span class="math notranslate nohighlight">\(\{c_k\}\)</span> er gitt ved</p>
+<div class="math notranslate nohighlight">
+\[
+c_{k + 1} = 4c_k \qfor k \in \natural \qder c_3 = 16
+\]</div>
+<p>Bestem de 5 første leddene i følgen.</p>
+<div class="answer-2 docutils container">
+<button class="answer-2-toggle" aria-expanded="false" data-label="Vis fasit">Vis fasit</button><div class="answer-2-content docutils container">
+<div class="math notranslate nohighlight">
+\[
+1, 4, 16, 64, 256
+\]</div>
+<div class="solution-2 docutils container">
+<button class="solution-2-toggle" aria-expanded="false" data-label="Vis løsningsforslag">Vis løsningsforslag</button><div class="solution-2-content docutils container">
+<p>Vi har at <span class="math notranslate nohighlight">\(c_3 = 16\)</span> som betyr at</p>
+<div class="math notranslate nohighlight">
+\[
+c_2 = \dfrac{c_3}{4} = 4 \qog c_1 = \dfrac{c_2}{4} = 1
+\]</div>
+<p>De resterende leddene får vi ved:</p>
+<div class="math notranslate nohighlight">
+\[
+c_4 = 4c_3 = 4 \cdot 16 = 64
+\]</div>
+<p>og</p>
+<div class="math notranslate nohighlight">
+\[
+c_5 = 4c_4 = 4 \cdot 64 = 256
+\]</div>
+<p>Altså er de fem første leddene i følgen</p>
+<div class="math notranslate nohighlight">
+\[
+1, 4, 16, 64, 256
+\]</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<hr class="docutils" />
+<section class="exercise-section" id="exercise-Oppgave-3">
+<h2>Oppgave 3<a class="headerlink" href="#exercise-Oppgave-3" title="Link to this heading">#</a></h2>
+<div class="exercise-body docutils container">
+<div class="part part-open docutils container">
+<div class="part-header docutils container">
+<div class="part-label docutils container">
+a)</div>
+<button class="part-toggle" data-open="Skjul oppgaven" data-closed="Vis oppgaven">Skjul oppgaven</button></div>
+<div class="part-body docutils container">
+<p>En rekke er gitt ved</p>
+<div class="math notranslate nohighlight">
+\[
+S = \sum_{n = 1}^5 (2n + 5)
+\]</div>
+<p>Bestem <span class="math notranslate nohighlight">\(S\)</span>.</p>
+<div class="answer-2 docutils container">
+<button class="answer-2-toggle" aria-expanded="false" data-label="Vis fasit">Vis fasit</button><div class="answer-2-content docutils container">
+<div class="math notranslate nohighlight">
+\[
+S = \sum_{n = 1}^5 (2n + 5) = 55
 \]</div>
 <div class="solution-2 docutils container">
 <button class="solution-2-toggle" aria-expanded="false" data-label="Vis løsningsforslag">Vis løsningsforslag</button><div class="solution-2-content docutils container">
 <div class="math notranslate nohighlight">
 \[\begin{split}
 \begin{align*}
-\sum_{n = 1}^5 (2n + 1) &amp;= (2 \cdot 1 + 1) + (2 \cdot 2 + 1) + (2 \cdot 3 + 1) + (2 \cdot 4 + 1) + (2 \cdot 5 + 1) \\
-&amp;= 3 + 5 + 7 + 9 + 11 \\
+S &amp;= \sum_{n = 1}^5 (2n + 5) \\
 \\
-&amp;= 35
+&amp;= (2\cdot 1 + 5) + (2\cdot 2 + 5) + (2\cdot 3 + 5) + (2\cdot 4 + 5) + (2\cdot 5 + 5) \\
+\\
+&amp;= 7 + 9 + 11 + 13 + 15 \\
+\\
+&amp;= 55
 \end{align*}
 \end{split}\]</div>
 </div>
@@ -788,25 +978,30 @@ a)</div>
 b)</div>
 <button class="part-toggle" data-open="Skjul oppgaven" data-closed="Vis oppgaven">Skjul oppgaven</button></div>
 <div class="part-body docutils container">
+<p>En rekke er gitt ved</p>
 <div class="math notranslate nohighlight">
 \[
-\sum_{n = 2}^4 (n^2 - 1)
+R = \sum_{m = 1}^4 (2^m + 1)
 \]</div>
+<p>Bestem <span class="math notranslate nohighlight">\(R\)</span>.</p>
 <div class="answer-2 docutils container">
 <button class="answer-2-toggle" aria-expanded="false" data-label="Vis fasit">Vis fasit</button><div class="answer-2-content docutils container">
 <div class="math notranslate nohighlight">
 \[
-\sum_{n = 2}^4 (n^2 - 1) = 26
+R = \sum_{m = 1}^4 (2^m + 1) = 34
 \]</div>
 <div class="solution-2 docutils container">
 <button class="solution-2-toggle" aria-expanded="false" data-label="Vis løsningsforslag">Vis løsningsforslag</button><div class="solution-2-content docutils container">
 <div class="math notranslate nohighlight">
 \[\begin{split}
 \begin{align*}
-\sum_{n = 2}^4 (n^2 - 1) &amp;= (2^2 - 1) + (3^2 - 1) + (4^2 - 1) \\
-&amp;= 3 + 8 + 15 \\
+R &amp;= \sum_{m = 1}^4 (2^m + 1) \\
 \\
-&amp;= 26
+&amp;= (2^1 + 1) + (2^2 + 1) + (2^3 + 1) + (2^4 + 1) \\
+\\
+&amp;= 3 + 5 + 9 + 17 \\
+\\
+&amp;= 34
 \end{align*}
 \end{split}\]</div>
 </div>
@@ -821,100 +1016,30 @@ b)</div>
 c)</div>
 <button class="part-toggle" data-open="Skjul oppgaven" data-closed="Vis oppgaven">Skjul oppgaven</button></div>
 <div class="part-body docutils container">
+<p>En rekke er gitt ved</p>
 <div class="math notranslate nohighlight">
 \[
-\sum_{n = 0}^3 2^n
+T = \sum_{k = 2}^6 (k^2 + 1)
 \]</div>
+<p>Bestem <span class="math notranslate nohighlight">\(T\)</span>.</p>
 <div class="answer-2 docutils container">
 <button class="answer-2-toggle" aria-expanded="false" data-label="Vis fasit">Vis fasit</button><div class="answer-2-content docutils container">
 <div class="math notranslate nohighlight">
 \[
-\sum_{n = 0}^3 2^n = 15
+T = \sum_{k = 2}^6 (k^2 + 1) = 95
 \]</div>
 <div class="solution-2 docutils container">
 <button class="solution-2-toggle" aria-expanded="false" data-label="Vis løsningsforslag">Vis løsningsforslag</button><div class="solution-2-content docutils container">
 <div class="math notranslate nohighlight">
 \[\begin{split}
 \begin{align*}
-\sum_{n = 0}^3 2^n &amp;= 2^0 + 2^1 + 2^2 + 2^3 \\
-&amp;= 1 + 2 + 4 + 8 \\
+T &amp;= \sum_{k = 2}^6 (k^2 + 1) \\
 \\
-&amp;= 15
-\end{align*}
-\end{split}\]</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-<hr class="docutils" />
-<section class="exercise-section" id="exercise-Oppgave-3">
-<h2>Oppgave 3<a class="headerlink" href="#exercise-Oppgave-3" title="Link to this heading">#</a></h2>
-<div class="exercise-body docutils container">
-<p>En følge <span class="math notranslate nohighlight">\(\{a_n\}\)</span> er definert av den rekursive formelen</p>
-<div class="math notranslate nohighlight">
-\[
-a_{n + 1} = a_n + 3 \qder a_1 = 2.
-\]</div>
-<div class="part part-open docutils container">
-<div class="part-header docutils container">
-<div class="part-label docutils container">
-a)</div>
-<button class="part-toggle" data-open="Skjul oppgaven" data-closed="Vis oppgaven">Skjul oppgaven</button></div>
-<div class="part-body docutils container">
-<p>Bestem <span class="math notranslate nohighlight">\(a_4\)</span>.</p>
-<div class="answer-2 docutils container">
-<button class="answer-2-toggle" aria-expanded="false" data-label="Vis fasit">Vis fasit</button><div class="answer-2-content docutils container">
-<div class="math notranslate nohighlight">
-\[
-a_4 = 11
-\]</div>
-<div class="solution-2 docutils container">
-<button class="solution-2-toggle" aria-expanded="false" data-label="Vis løsningsforslag">Vis løsningsforslag</button><div class="solution-2-content docutils container">
-<p>Vi bruker den rekursive formelen til å regne oss fra <span class="math notranslate nohighlight">\(a_1\)</span> fram til <span class="math notranslate nohighlight">\(a_4\)</span>:</p>
-<div class="math notranslate nohighlight">
-\[\begin{split}
-\begin{align*}
-a_2 &amp;= a_1 + 3 = 2 + 3 = 5 \\
+&amp;= (2^2 + 1) + (3^2 + 1) + (4^2 + 1) + (5^2 + 1) + (6^2 + 1) \\
 \\
-a_3 &amp;= a_2 + 3 = 5 + 3 = 8 \\
+&amp;= 5 + 10 + 17 + 26 + 37 \\
 \\
-a_4 &amp;= a_3 + 3 = 8 + 3 = 11
-\end{align*}
-\end{split}\]</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-<div class="part part-open docutils container">
-<div class="part-header docutils container">
-<div class="part-label docutils container">
-b)</div>
-<button class="part-toggle" data-open="Skjul oppgaven" data-closed="Vis oppgaven">Skjul oppgaven</button></div>
-<div class="part-body docutils container">
-<p>Regn ut <span class="math notranslate nohighlight">\(\sum\limits_{n = 1}^4 a_n\)</span></p>
-<div class="answer-2 docutils container">
-<button class="answer-2-toggle" aria-expanded="false" data-label="Vis fasit">Vis fasit</button><div class="answer-2-content docutils container">
-<div class="math notranslate nohighlight">
-\[
-\sum\limits_{n = 1}^4 a_n = 26
-\]</div>
-<div class="solution-2 docutils container">
-<button class="solution-2-toggle" aria-expanded="false" data-label="Vis løsningsforslag">Vis løsningsforslag</button><div class="solution-2-content docutils container">
-<p>Vi regner ut summen:</p>
-<div class="math notranslate nohighlight">
-\[\begin{split}
-\begin{align*}
-\sum\limits_{n = 1}^4 a_n &amp;= a_1 + a_2 + a_3 + a_4 \\
-\\
-&amp;= 2 + 5 + 8 + 11 \\
-\\
-&amp;= 26
+&amp;= 95
 \end{align*}
 \end{split}\]</div>
 </div>
@@ -929,18 +1054,40 @@ b)</div>
 <section class="exercise-section" id="exercise-Oppgave-4">
 <h2>Oppgave 4<a class="headerlink" href="#exercise-Oppgave-4" title="Link to this heading">#</a></h2>
 <div class="exercise-body docutils container">
-<p>En rekke <span class="math notranslate nohighlight">\(S\)</span> er gitt ved</p>
-<div class="math notranslate nohighlight">
-\[
-S = 1 + 2 + 4 + 8 + 16 + \ldots
-\]</div>
 <div class="part part-open docutils container">
 <div class="part-header docutils container">
 <div class="part-label docutils container">
 a)</div>
 <button class="part-toggle" data-open="Skjul oppgaven" data-closed="Vis oppgaven">Skjul oppgaven</button></div>
 <div class="part-body docutils container">
-<p>Finn delsummen <span class="math notranslate nohighlight">\(S_5\)</span>.</p>
+<p>Gitt likningen</p>
+<div class="math notranslate nohighlight">
+\[
+\sum_{n = 1}^5 (3n + 2) = \sum_{k = 0}^4 a_k
+\]</div>
+<p>Bestem et mulig uttrykk for <span class="math notranslate nohighlight">\(a_k\)</span>.</p>
+<div class="answer-2 docutils container">
+<button class="answer-2-toggle" aria-expanded="false" data-label="Vis fasit">Vis fasit</button><div class="answer-2-content docutils container">
+<div class="math notranslate nohighlight">
+\[
+a_k = 3k + 5
+\]</div>
+<div class="solution-2 docutils container">
+<button class="solution-2-toggle" aria-expanded="false" data-label="Vis løsningsforslag">Vis løsningsforslag</button><div class="solution-2-content docutils container">
+<p>Vi setter <span class="math notranslate nohighlight">\(k = n - 1\)</span> slik at <span class="math notranslate nohighlight">\(n = k + 1\)</span>. Da får vi</p>
+<div class="math notranslate nohighlight">
+\[
+\sum_{k = 0}^4 \left( 3(k + 1) + 2 \right) = \sum_{k = 0}^4 (3k + 5)
+\]</div>
+<p>som gir at</p>
+<div class="math notranslate nohighlight">
+\[
+a_k = 3k + 5
+\]</div>
+</div>
+</div>
+</div>
+</div>
 </div>
 </div>
 <div class="part part-open docutils container">
@@ -949,7 +1096,102 @@ a)</div>
 b)</div>
 <button class="part-toggle" data-open="Skjul oppgaven" data-closed="Vis oppgaven">Skjul oppgaven</button></div>
 <div class="part-body docutils container">
-<p>Finn en rekursiv formel for delsummen <span class="math notranslate nohighlight">\(S_N\)</span>.</p>
+<p>Gitt likningen</p>
+<div class="math notranslate nohighlight">
+\[
+\sum_{m = 0}^{99} \dfrac{1}{3^{m + 1}} = \sum_{k = 1}^{100} b_k
+\]</div>
+<p>Bestem et mulig uttrykk for <span class="math notranslate nohighlight">\(b_k\)</span>.</p>
+<div class="answer-2 docutils container">
+<button class="answer-2-toggle" aria-expanded="false" data-label="Vis fasit">Vis fasit</button><div class="answer-2-content docutils container">
+<div class="math notranslate nohighlight">
+\[
+b_k = \frac{1}{3^k}
+\]</div>
+<div class="solution-2 docutils container">
+<button class="solution-2-toggle" aria-expanded="false" data-label="Vis løsningsforslag">Vis løsningsforslag</button><div class="solution-2-content docutils container">
+<p>Vi setter <span class="math notranslate nohighlight">\(k = m + 1\)</span> som gir <span class="math notranslate nohighlight">\(m = k - 1\)</span>. Da har vi at</p>
+<div class="math notranslate nohighlight">
+\[
+\sum_{k = 1}^{100} b_k = \sum_{k = 1}^{100} \frac{1}{3^{k + 1 - 1}} = \sum_{k = 1}^{100} \frac{1}{3^k}
+\]</div>
+<p>Altså er</p>
+<div class="math notranslate nohighlight">
+\[
+b_k = \frac{1}{3^k}
+\]</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="part part-open docutils container">
+<div class="part-header docutils container">
+<div class="part-label docutils container">
+c)</div>
+<button class="part-toggle" data-open="Skjul oppgaven" data-closed="Vis oppgaven">Skjul oppgaven</button></div>
+<div class="part-body docutils container">
+<p>Gitt likningen</p>
+<div class="math notranslate nohighlight">
+\[
+\sum_{n = 1}^{10} \dfrac{1}{(n + 2)^2} = \sum_{k = x}^{y} \dfrac{1}{k^2}
+\]</div>
+<p>Bestem <span class="math notranslate nohighlight">\(x\)</span> og <span class="math notranslate nohighlight">\(y\)</span>.</p>
+<div class="answer-2 docutils container">
+<button class="answer-2-toggle" aria-expanded="false" data-label="Vis fasit">Vis fasit</button><div class="answer-2-content docutils container">
+<div class="math notranslate nohighlight">
+\[
+x = 3 \and y = 12
+\]</div>
+<div class="solution-2 docutils container">
+<button class="solution-2-toggle" aria-expanded="false" data-label="Vis løsningsforslag">Vis løsningsforslag</button><div class="solution-2-content docutils container">
+<p>Vi har at <span class="math notranslate nohighlight">\(k = n + 2\)</span>.</p>
+<p>Startverdien til <span class="math notranslate nohighlight">\(n\)</span> er <span class="math notranslate nohighlight">\(n = 1\)</span> som betyr at startverdien til <span class="math notranslate nohighlight">\(k\)</span> er <span class="math notranslate nohighlight">\(k = 1 + 2 = 3\)</span>.</p>
+<p>Sluttverdien til <span class="math notranslate nohighlight">\(n\)</span> er <span class="math notranslate nohighlight">\(n = 10\)</span> som betyr at sluttverdien til <span class="math notranslate nohighlight">\(k\)</span> er <span class="math notranslate nohighlight">\(k = 10 + 2 = 12\)</span>.</p>
+<p>Dermed er</p>
+<div class="math notranslate nohighlight">
+\[
+x = 3 \and y = 12
+\]</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="part part-open docutils container">
+<div class="part-header docutils container">
+<div class="part-label docutils container">
+d)</div>
+<button class="part-toggle" data-open="Skjul oppgaven" data-closed="Vis oppgaven">Skjul oppgaven</button></div>
+<div class="part-body docutils container">
+<p>Gitt likningen</p>
+<div class="math notranslate nohighlight">
+\[
+\sum_{n = -5}^{5} 2^{n + 5} = \sum_{m = x}^{y} 2^m
+\]</div>
+<p>Bestem <span class="math notranslate nohighlight">\(x\)</span> og <span class="math notranslate nohighlight">\(y\)</span>.</p>
+<div class="answer-2 docutils container">
+<button class="answer-2-toggle" aria-expanded="false" data-label="Vis fasit">Vis fasit</button><div class="answer-2-content docutils container">
+<div class="math notranslate nohighlight">
+\[
+x = 0 \and y = 10
+\]</div>
+<div class="solution-2 docutils container">
+<button class="solution-2-toggle" aria-expanded="false" data-label="Vis løsningsforslag">Vis løsningsforslag</button><div class="solution-2-content docutils container">
+<p>Vi har at <span class="math notranslate nohighlight">\(m = n + 5\)</span>.</p>
+<p>Startverdien til <span class="math notranslate nohighlight">\(n\)</span> er <span class="math notranslate nohighlight">\(n = -5\)</span> som gir at startverdien til <span class="math notranslate nohighlight">\(m\)</span> er <span class="math notranslate nohighlight">\(m = -5 + 5 = 0\)</span>.</p>
+<p>Sluttverdien til <span class="math notranslate nohighlight">\(n\)</span> er <span class="math notranslate nohighlight">\(n = 5\)</span> som gir at sluttverdien til <span class="math notranslate nohighlight">\(m\)</span> er <span class="math notranslate nohighlight">\(m = 5 + 5 = 10\)</span>.</p>
+<p>Dermed er</p>
+<div class="math notranslate nohighlight">
+\[
+x = 0 \and y = 10
+\]</div>
+</div>
+</div>
+</div>
+</div>
 </div>
 </div>
 </div>
@@ -958,18 +1200,48 @@ b)</div>
 <section class="exercise-section" id="exercise-Oppgave-5">
 <h2>Oppgave 5<a class="headerlink" href="#exercise-Oppgave-5" title="Link to this heading">#</a></h2>
 <div class="exercise-body docutils container">
-<p>En følge <span class="math notranslate nohighlight">\(\{a_n\}\)</span> er gitt ved</p>
-<div class="math notranslate nohighlight">
-\[
-1, 2, 4, 8, 16, 32, \ldots
-\]</div>
 <div class="part part-open docutils container">
 <div class="part-header docutils container">
 <div class="part-label docutils container">
 a)</div>
 <button class="part-toggle" data-open="Skjul oppgaven" data-closed="Vis oppgaven">Skjul oppgaven</button></div>
 <div class="part-body docutils container">
-<p>Finn en rekursjonsformel som gir en sammenheng mellom <span class="math notranslate nohighlight">\(a_{n + 1}\)</span> og <span class="math notranslate nohighlight">\(a_n\)</span>.</p>
+<p>En følge <span class="math notranslate nohighlight">\(\{F_n\}\)</span> er gitt ved</p>
+<div class="math notranslate nohighlight">
+\[
+F_{n + 2} = F_{n + 1} + F_n \qfor n \in \natural \qder F_1 = 1 \qog F_2 = 1
+\]</div>
+<p>Bestem de 5 første leddene i følgen.</p>
+<div class="answer-2 docutils container">
+<button class="answer-2-toggle" aria-expanded="false" data-label="Vis fasit">Vis fasit</button><div class="answer-2-content docutils container">
+<div class="math notranslate nohighlight">
+\[
+1, 1, 2, 3, 5
+\]</div>
+<div class="solution-2 docutils container">
+<button class="solution-2-toggle" aria-expanded="false" data-label="Vis løsningsforslag">Vis løsningsforslag</button><div class="solution-2-content docutils container">
+<p>Vi har at</p>
+<div class="math notranslate nohighlight">
+\[
+F_3 = F_2 + F_1 = 1 + 1 = 2
+\]</div>
+<div class="math notranslate nohighlight">
+\[
+F_4 = F_3 + F_2 = 2 + 1 = 3
+\]</div>
+<div class="math notranslate nohighlight">
+\[
+F_5 = F_4 + F_3 = 3 + 2 = 5
+\]</div>
+<p>Dermed er de fem første leddene i følgen</p>
+<div class="math notranslate nohighlight">
+\[
+1, 1, 2, 3, 5
+\]</div>
+</div>
+</div>
+</div>
+</div>
 </div>
 </div>
 <div class="part part-open docutils container">
@@ -978,7 +1250,42 @@ a)</div>
 b)</div>
 <button class="part-toggle" data-open="Skjul oppgaven" data-closed="Vis oppgaven">Skjul oppgaven</button></div>
 <div class="part-body docutils container">
-<p>Finn en eksplisitt formel for <span class="math notranslate nohighlight">\(a_n\)</span>.</p>
+<p>En følge <span class="math notranslate nohighlight">\(\{G_n\}\)</span> er gitt ved</p>
+<div class="math notranslate nohighlight">
+\[
+G_{n + 2} = G_{n + 1}G_n \qfor n \in \natural \qder G_1 = 2 \qog G_2 = 3
+\]</div>
+<p>Bestem de 5 første leddene i følgen.</p>
+<div class="answer-2 docutils container">
+<button class="answer-2-toggle" aria-expanded="false" data-label="Vis fasit">Vis fasit</button><div class="answer-2-content docutils container">
+<div class="math notranslate nohighlight">
+\[
+2, 3, 6, 18, 108
+\]</div>
+<div class="solution-2 docutils container">
+<button class="solution-2-toggle" aria-expanded="false" data-label="Vis løsningsforslag">Vis løsningsforslag</button><div class="solution-2-content docutils container">
+<p>Vi har at</p>
+<div class="math notranslate nohighlight">
+\[
+G_3 = G_2 G_1 = 3 \cdot 2 = 6
+\]</div>
+<div class="math notranslate nohighlight">
+\[
+G_4 = G_3 G_2 = 6 \cdot 3 = 18
+\]</div>
+<div class="math notranslate nohighlight">
+\[
+G_5 = G_4 G_3 = 18 \cdot 6 = 108
+\]</div>
+<p>De fem første leddene i følgen er dermed</p>
+<div class="math notranslate nohighlight">
+\[
+2, 3, 6, 18, 108
+\]</div>
+</div>
+</div>
+</div>
+</div>
 </div>
 </div>
 </div>
@@ -987,10 +1294,144 @@ b)</div>
 <section class="exercise-section" id="exercise-Oppgave-6">
 <h2>Oppgave 6<a class="headerlink" href="#exercise-Oppgave-6" title="Link to this heading">#</a></h2>
 <div class="exercise-body docutils container">
+<p>En legende sier som følger: <a class="reference external" href="https://en.wikipedia.org/wiki/Carl_Friedrich_Gauss">Carl Friedrich Gauss</a>, ca. 10 år gammel, var en forstyrrende elev og fikk angiveligvis som straff å summere de 100 første naturlige tallene. Læreren tenkte at dette ville holde Gauss opptatt en stund, men lille Gauss kom på en smart idé hvor han løste oppgaven umiddelbart. Han skrev opp summen av tallene på to måter:</p>
+<div class="math notranslate nohighlight">
+\[\begin{split}
+\begin{align*}
+S &amp;= 1 + 2 + 3 + \ldots + 98 + 99 + 100 \\
+\\
+S &amp;= 100 + 99 + 98 + \ldots + 3 + 2 + 1
+\end{align*}
+\end{split}\]</div>
+<p>Herfra gjorde han et lurt grep som gjorde at han kunne bestemme <span class="math notranslate nohighlight">\(S\)</span> med en likning.</p>
+<div class="part part-open docutils container">
+<div class="part-header docutils container">
+<div class="part-label docutils container">
+a)</div>
+<button class="part-toggle" data-open="Skjul oppgaven" data-closed="Vis oppgaven">Skjul oppgaven</button></div>
+<div class="part-body docutils container">
+<p>Bruk strategien til Gauss til å finne verdien til <span class="math notranslate nohighlight">\(S\)</span>.</p>
+<div class="answer-2 docutils container">
+<button class="answer-2-toggle" aria-expanded="false" data-label="Vis fasit">Vis fasit</button><div class="answer-2-content docutils container">
+<div class="math notranslate nohighlight">
+\[
+S = 5050
+\]</div>
+<div class="solution-2 docutils container">
+<button class="solution-2-toggle" aria-expanded="false" data-label="Vis løsningsforslag">Vis løsningsforslag</button><div class="solution-2-content docutils container">
+<div class="math notranslate nohighlight">
+\[\begin{split}
+\begin{align*}
+S &amp;= 1 + 2 + 3 + \ldots + 98 + 99 + 100 \\
+\\
+S &amp;= 100 + 99 + 98 + \ldots + 3 + 2 + 1 \\
+\\
+2S &amp;= \underbrace{101 + 101 + 101 + \ldots + 101}_{100 \, \mathrm{ledd}} \\
+\\
+2S &amp;= 101 \cdot 100 \\
+\\
+S &amp;= \frac{101 \cdot 100}{2} = 5050
+\end{align*}
+\end{split}\]</div>
+<p>Dermed er summen av de 100 første naturlige tallene</p>
+<div class="math notranslate nohighlight">
+\[
+S = 5050
+\]</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="part part-open docutils container">
+<div class="part-header docutils container">
+<div class="part-label docutils container">
+b)</div>
+<button class="part-toggle" data-open="Skjul oppgaven" data-closed="Vis oppgaven">Skjul oppgaven</button></div>
+<div class="part-body docutils container">
+<p>Bestem summen av rekka</p>
+<div class="math notranslate nohighlight">
+\[
+R = 2 + 4 + \ldots + 98 + 100
+\]</div>
+<div class="answer-2 docutils container">
+<button class="answer-2-toggle" aria-expanded="false" data-label="Vis fasit">Vis fasit</button><div class="answer-2-content docutils container">
+<div class="math notranslate nohighlight">
+\[
+R = 2550
+\]</div>
+<div class="solution-2 docutils container">
+<button class="solution-2-toggle" aria-expanded="false" data-label="Vis løsningsforslag">Vis løsningsforslag</button><div class="solution-2-content docutils container">
+<div class="math notranslate nohighlight">
+\[\begin{split}
+\begin{align*}
+R &amp;= 2 + 4 + \ldots + 98 + 100 \\
+\\
+R &amp;= 100 + 98 + \ldots + 4 + 2 \\
+\\
+2R &amp;= \underbrace{102 + 102 + \ldots + 102}_{50 \, \mathrm{ledd}} \\
+\\
+2R &amp;= 102 \cdot 50 \\
+\\
+R &amp;= \frac{102 \cdot 50}{2} = 2550
+\end{align*}
+\end{split}\]</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="part part-open docutils container">
+<div class="part-header docutils container">
+<div class="part-label docutils container">
+c)</div>
+<button class="part-toggle" data-open="Skjul oppgaven" data-closed="Vis oppgaven">Skjul oppgaven</button></div>
+<div class="part-body docutils container">
+<p>Bestem summen av rekka</p>
+<div class="math notranslate nohighlight">
+\[
+T = 1 + 3 + \ldots + 97 + 99
+\]</div>
+<div class="answer-2 docutils container">
+<button class="answer-2-toggle" aria-expanded="false" data-label="Vis fasit">Vis fasit</button><div class="answer-2-content docutils container">
+<div class="math notranslate nohighlight">
+\[
+T = 2500
+\]</div>
+<div class="solution-2 docutils container">
+<button class="solution-2-toggle" aria-expanded="false" data-label="Vis løsningsforslag">Vis løsningsforslag</button><div class="solution-2-content docutils container">
+<div class="math notranslate nohighlight">
+\[\begin{split}
+\begin{align*}
+T &amp;= 1 + 3 + \ldots + 97 + 99 \\
+\\
+T &amp;= 99 + 97 + \ldots + 3 + 1 \\
+\\
+2T &amp;= \underbrace{100 + 100 + \ldots + 100}_{50 \, \mathrm{ledd}} \\
+\\
+2T &amp;= 100 \cdot 50 \\
+\\
+T &amp;= \frac{100 \cdot 50}{2} = 2500
+\end{align*}
+\end{split}\]</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<hr class="docutils" />
+<section class="exercise-section" id="exercise-Oppgave-7">
+<h2>Oppgave 7<a class="headerlink" href="#exercise-Oppgave-7" title="Link to this heading">#</a></h2>
+<div class="exercise-body docutils container">
 <p>En rekke er gitt ved</p>
 <div class="math notranslate nohighlight">
 \[
-R = \dfrac{1}{\sqrt{1} + \sqrt{2}} + \dfrac{1}{\sqrt{2} + \sqrt{3}} + \dfrac{1}{\sqrt{3} + \sqrt{4}} + \ldots + \dfrac{1}{\sqrt{99} + \sqrt{100}}
+S = \dfrac{1}{\sqrt{1} + \sqrt{2}} + \dfrac{1}{\sqrt{2} + \sqrt{3}} + \dfrac{1}{\sqrt{3} + \sqrt{4}} + \ldots + \dfrac{1}{\sqrt{99} + \sqrt{100}}
 \]</div>
 <div class="part part-open docutils container">
 <div class="part-header docutils container">
@@ -1001,7 +1442,7 @@ a)</div>
 <div class="hint docutils container">
 <button class="hint-toggle" aria-expanded="false" data-label="Hint">Hint</button><div class="hint-content docutils container">
 <p>Konjugatsetningen sier at <span class="math notranslate nohighlight">\((a + b)(a - b) = a^2 - b^2\)</span>.</p>
-<p>Gang med noe i teller og nevner ved å bruke konjugatsetningen så du blir kvitt brøkene.</p>
+<p>Gang med noe i teller og nevner ved å bruke konjugatsetningen så du blir kvitt brøkene. Vi kaller det å <strong>konjugere</strong> uttrykket.</p>
 </div>
 </div>
 <p>Vis at</p>
@@ -1009,6 +1450,26 @@ a)</div>
 \[
 \dfrac{1}{\sqrt{x} + \sqrt{x + 1}} = \sqrt{x + 1} - \sqrt{x}
 \]</div>
+<div class="solution-2 docutils container">
+<button class="solution-2-toggle" aria-expanded="false" data-label="Vis løsningsforslag">Vis løsningsforslag</button><div class="solution-2-content docutils container">
+<div class="math notranslate nohighlight">
+\[\begin{split}
+\begin{align*}
+\dfrac{1}{\sqrt{x} + \sqrt{x + 1}} &amp;= \dfrac{1}{\sqrt{x} + \sqrt{x + 1}} \cdot \dfrac{\sqrt{x} - \sqrt{x + 1}}{\sqrt{x} - \sqrt{x + 1}} \\
+\\
+&amp;= \dfrac{\sqrt{x} - \sqrt{x + 1}}{(\sqrt{x} + \sqrt{x + 1})(\sqrt{x} - \sqrt{x + 1})} \\
+\\
+&amp;= \dfrac{\sqrt{x} - \sqrt{x + 1}}{\sqrt{x}^2 - \sqrt{x + 1}^2} \\
+\\
+&amp;= \dfrac{\sqrt{x} - \sqrt{x + 1}}{x - (x + 1)} \\
+\\
+&amp;= \dfrac{\sqrt{x} - \sqrt{x + 1}}{-1} \\
+\\
+&amp;= \sqrt{x + 1} - \sqrt{x}
+\end{align*}
+\end{split}\]</div>
+</div>
+</div>
 </div>
 </div>
 <div class="part part-open docutils container">
@@ -1017,7 +1478,41 @@ a)</div>
 b)</div>
 <button class="part-toggle" data-open="Skjul oppgaven" data-closed="Vis oppgaven">Skjul oppgaven</button></div>
 <div class="part-body docutils container">
-<p>Bestem <span class="math notranslate nohighlight">\(R\)</span>.</p>
+<p>Bestem <span class="math notranslate nohighlight">\(S\)</span>.</p>
+<div class="answer-2 docutils container">
+<button class="answer-2-toggle" aria-expanded="false" data-label="Vis fasit">Vis fasit</button><div class="answer-2-content docutils container">
+<div class="math notranslate nohighlight">
+\[
+S = 9
+\]</div>
+<div class="solution-2 docutils container">
+<button class="solution-2-toggle" aria-expanded="false" data-label="Vis løsningsforslag">Vis løsningsforslag</button><div class="solution-2-content docutils container">
+<div class="math notranslate nohighlight">
+\[\begin{split}
+\begin{align*}
+S &amp;= \dfrac{1}{\sqrt{1} + \sqrt{2}} + \dfrac{1}{\sqrt{2} + \sqrt{3}} + \dfrac{1}{\sqrt{3} + \sqrt{4}} + \ldots + \dfrac{1}{\sqrt{99} + \sqrt{100}} \\
+\\
+&amp;= \sum_{n = 1}^{99}\dfrac{1}{\sqrt{n} + \sqrt{n + 1}} \\
+\\
+&amp;= \sum_{n = 1}^{99} (\sqrt{n + 1} - \sqrt{n}) \\
+\\
+&amp;= \sum_{n = 1}^{99} \sqrt{n + 1} - \sum_{n = 1}^{99} \sqrt{n} \\
+\\
+&amp;= \sum_{n = 2}^{100} \sqrt{n} - \sum_{n = 1}^{99} \sqrt{n} \\
+\\
+&amp;= \sqrt{100} + \sum_{n = 2}^{99} \sqrt{n} - \sum_{n = 2}^{99} \sqrt{n} - \sqrt{1} \\
+\\
+&amp;= \sqrt{100} - \sqrt{1} \\
+\\
+&amp;= 10 - 1 \\
+\\
+&amp;= 9
+\end{align*}
+\end{split}\]</div>
+</div>
+</div>
+</div>
+</div>
 </div>
 </div>
 </div>
@@ -1054,6 +1549,24 @@ b)</div>
                 <footer class="prev-next-footer d-print-none">
                   
 <div class="prev-next-area">
+    <a class="left-prev"
+       href="teori.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title"><span class="section-number">13. </span>Følger og rekker</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="../../oppgavesamling/romgeometri.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Oppgavesamling: Romgeometri</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
 </div>
                 </footer>
               
@@ -1076,6 +1589,7 @@ b)</div>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#exercise-Oppgave-4">Oppgave 4</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#exercise-Oppgave-5">Oppgave 5</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#exercise-Oppgave-6">Oppgave 6</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#exercise-Oppgave-7">Oppgave 7</a></li>
 </ul>
   </nav></div>
 

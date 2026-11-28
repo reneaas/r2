@@ -8,7 +8,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>Følger og rekker &#8212; Matematikk R2</title>
+    <title>13. Følger og rekker &#8212; Matematikk R2</title>
   
   
   
@@ -319,6 +319,8 @@
     <link rel="icon" href="../../../_static/favicon.ico"/>
     <link rel="index" title="Index" href="../../../genindex.html" />
     <link rel="search" title="Search" href="../../../search.html" />
+    <link rel="next" title="Oppgaver: Følger og rekker" href="oppgaver.html" />
+    <link rel="prev" title="12. Sammendrag: Trigonometri" href="../../trigonometri/sammendrag/teori.html" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="norwegian"/>
@@ -418,8 +420,6 @@
       
       
       
-        
-      
       <div class="bd-sidebar-primary bd-sidebar">
         
 
@@ -514,6 +514,13 @@
 </ul>
 </details></li>
 <li class="toctree-l1"><a class="reference internal" href="../../trigonometri/sammendrag/teori.html">12. Sammendrag</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">III. Følger og rekker</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1 current active has-children"><a class="current reference internal" href="#">13. Følger og rekker</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="oppgaver.html">Oppgaver</a></li>
+</ul>
+</details></li>
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Oppgavesamlinger</span></p>
 <ul class="nav bd-sidenav">
@@ -711,14 +718,11 @@ document.write(`
                 <article class="bd-article">
                   
   <section class="tex2jax_ignore mathjax_ignore" id="folger-og-rekker">
-<h1>Følger og rekker<a class="headerlink" href="#folger-og-rekker" title="Link to this heading">#</a></h1>
+<h1><span class="section-number">13. </span>Følger og rekker<a class="headerlink" href="#folger-og-rekker" title="Link to this heading">#</a></h1>
 <div class="goals docutils container">
-<button class="goals-toggle" aria-expanded="false" data-label="Læringsmål">Læringsmål</button><div class="goals-content docutils container">
+<button class="goals-toggle" aria-expanded="false" data-label="Vis kompetansemål">Vis kompetansemål</button><div class="goals-content docutils container">
 <ul class="simple">
-<li><p>Kunne veksle mellom eksplisitte summer og summetegn, og regne ut summen av rekker skrevet med summetegn.</p></li>
-<li><p>Kunne finne formelen for det <span class="math notranslate nohighlight">\(n\)</span>-te leddet i en følge.</p></li>
-<li><p>Kunne finne rekursive formler for leddene i en følge.</p></li>
-<li><p>Kunne finne rekursive formler for summen av rekker.</p></li>
+<li><p>utforske egenskaper ved ulike rekker og gjøre rede for praktiske anvendelser av egenskaper ved rekker</p></li>
 </ul>
 </div>
 </div>
@@ -729,18 +733,19 @@ document.write(`
 \[
 2, 4, 6, 8, 10
 \]</div>
-<p>en tallfølge som består av fem <strong>ledd</strong>. Vi kaller det første tallet <span class="math notranslate nohighlight">\(a_1\)</span> i følgen for det første <strong>leddet</strong>, det andre tallet <span class="math notranslate nohighlight">\(a_2\)</span> for det andre leddet, og så videre. Det <span class="math notranslate nohighlight">\(n\)</span>-te leddet i en følge skriver vi gjerne som <span class="math notranslate nohighlight">\(a_n\)</span>. Følgen kan bestå av endelig mange ledd, eller det kan være uendelig mange ledd. Vi kaller <span class="math notranslate nohighlight">\(n\)</span> for <strong>indeksen</strong> til leddet <span class="math notranslate nohighlight">\(a_n\)</span>.</p>
+<p>en tallfølge som består av fem <strong>ledd</strong>. Vi kaller det første tallet <span class="math notranslate nohighlight">\(a_1\)</span> i følgen for det første <strong>leddet</strong>, det andre tallet <span class="math notranslate nohighlight">\(a_2\)</span> for det andre leddet, og så videre.
+Det <span class="math notranslate nohighlight">\(n\)</span>-te leddet i en følge skriver vi som <span class="math notranslate nohighlight">\(a_n\)</span>. Følgen kan bestå av endelig mange ledd, eller det kan være uendelig mange ledd.
+Vi kaller <span class="math notranslate nohighlight">\(n\)</span> for <strong>indeksen</strong> til det <span class="math notranslate nohighlight">\(n\)</span>-te leddet <span class="math notranslate nohighlight">\(a_n\)</span>. Fordi det er tungvint å skrive ut alle leddene i en følge <span class="math notranslate nohighlight">\(a_1, a_2, \ldots, a_n\)</span>, så har man blitt enige om at man bruker skrivemåten <span class="math notranslate nohighlight">\(\{a_n\}\)</span> for å referere til følgen.</p>
+<p>Merk at det naturligvis er lov å bruke andre bokstaver enn <span class="math notranslate nohighlight">\(n\)</span>. Vi kan like gjerne bruke <span class="math notranslate nohighlight">\(m\)</span> eller <span class="math notranslate nohighlight">\(k\)</span> når vi skriver følgen.</p>
 <section class="summary-section" id="summary-Folger">
 <h3>Følger<a class="headerlink" href="#summary-Folger" title="Link to this heading">#</a></h3>
 <div class="summary-body docutils container">
-<p>En (tall)følge <span class="math notranslate nohighlight">\(\{a_n\}_{n=1}^N\)</span> er en ordnet liste med tall som følger et bestemt mønster. Det <span class="math notranslate nohighlight">\(n\)</span>-te leddet i en følge skriver vi som <span class="math notranslate nohighlight">\(a_n\)</span>, og skriver følgen som</p>
+<p>En følge <span class="math notranslate nohighlight">\(\{a_n\}\)</span> er en ordnet liste med tall som følger et bestemt mønster. Det <span class="math notranslate nohighlight">\(n\)</span>-te leddet i en følge skriver vi som <span class="math notranslate nohighlight">\(a_n\)</span>, og skriver følgen som</p>
 <div class="math notranslate nohighlight">
 \[
-a_1, \, a_2, \, a_3, \, \ldots, \, a_N
+a_1, \, a_2, \, a_3, \, \ldots,
 \]</div>
-<blockquote>
-<div><p>Når verdiene som <span class="math notranslate nohighlight">\(n\)</span> kan ha i en følge er underforstått, så skriver vi ofte bare <span class="math notranslate nohighlight">\(\{a_n\}\)</span> for å betegne følgen.</p>
-</div></blockquote>
+<p>Dersom følgen har <span class="math notranslate nohighlight">\(N\)</span> ledd, så skriver vi noen ganger <span class="math notranslate nohighlight">\(\{a_n\}_{n=1}^N\)</span> for å angi at indeksen går fra <span class="math notranslate nohighlight">\(n = 1\)</span> til <span class="math notranslate nohighlight">\(n = N\)</span>.</p>
 </div>
 </section>
 <hr class="docutils" />
@@ -758,7 +763,7 @@ a_1, \, a_2, \, a_3, \, \ldots, \, a_N
 <div class="sd-card-body docutils">
 <div class="math notranslate nohighlight">
 \[
-2, 4, 6, 8, 10, \ldots, 2n, \ldots
+\{2n\} = 2, 4, 6, 8, 10, \ldots, 
 \]</div>
 </div>
 </div>
@@ -771,7 +776,7 @@ a_1, \, a_2, \, a_3, \, \ldots, \, a_N
 <div class="sd-card-body docutils">
 <div class="math notranslate nohighlight">
 \[
-1, 3, 5, 7, 9, \ldots, 2n-1, \ldots
+\{2m - 1\} = 1, 3, 5, 7, 9, \ldots,
 \]</div>
 </div>
 </div>
@@ -784,7 +789,7 @@ a_1, \, a_2, \, a_3, \, \ldots, \, a_N
 <div class="sd-card-body docutils">
 <div class="math notranslate nohighlight">
 \[
-1, 4, 9, 16, 25, \ldots, n^2, \ldots
+\{k^2\} = 1, 4, 9, 16, 25, \ldots,
 \]</div>
 </div>
 </div>
@@ -792,12 +797,12 @@ a_1, \, a_2, \, a_3, \, \ldots, \, a_N
 <div class="sd-col sd-d-flex-row sd-col-6 sd-col-xs-6 sd-col-sm-6 sd-col-md-6 sd-col-lg-6 docutils">
 <div class="sd-card sd-sphinx-override sd-w-100 sd-shadow-sm docutils">
 <div class="sd-card-header docutils">
-<p class="sd-card-text"><strong>Fibonaccitallene</strong></p>
+<p class="sd-card-text"><strong>Stambrøkene</strong></p>
 </div>
 <div class="sd-card-body docutils">
 <div class="math notranslate nohighlight">
 \[
-1, 1, 2, 3, 5, 8, 13, \ldots
+\left\{\dfrac{1}{\ell}\right\} = 1, \frac{1}{2}, \frac{1}{3}, \frac{1}{4}, \ldots
 \]</div>
 </div>
 </div>
@@ -809,7 +814,7 @@ a_1, \, a_2, \, a_3, \, \ldots, \, a_N
 <section class="summary-section" id="summary-Representasjoner-av-folger">
 <h3>Representasjoner av følger<a class="headerlink" href="#summary-Representasjoner-av-folger" title="Link to this heading">#</a></h3>
 <div class="summary-body docutils container">
-<p>Følger kan representeres på to måter med</p>
+<p>Leddene i en følge kan representeres på to måter med</p>
 <ol class="arabic simple">
 <li><p>en <strong>eksplisitt formel</strong> som gir verdien til det <span class="math notranslate nohighlight">\(n\)</span>-te leddet direkte.</p></li>
 <li><p>en <strong>rekursjonsformel</strong> som forteller hvordan vi finner det neste leddet dersom vi kjenner verdien til det forrige leddet.</p></li>
@@ -852,18 +857,18 @@ a_{n + 1} = a_n + 2 \qder a_1 = 3
 <p>En følge <span class="math notranslate nohighlight">\(\{a_n\}\)</span> er gitt ved den eksplisitte formelen</p>
 <div class="math notranslate nohighlight">
 \[
-a_n = 2n - 1 \qfor n = 1, 2, 3, \ldots
+a_n = 2n + 3 \qfor n = 1, 2, 3, \ldots
 \]</div>
 <p>Finn de fem første leddene i følgen.</p>
 <div class="solution-2 is-open docutils container">
 <button class="solution-2-toggle" aria-expanded="true" data-label="Vis løsningsforslag">Skjul løsningsforslag</button><div class="solution-2-content docutils container">
 <p>Vi regner ut verdiene i følgen for <span class="math notranslate nohighlight">\(n = 1, 2, 3, 4, 5\)</span></p>
 <div class="munchboka-table-container docutils container">
-<div class="munchboka-table-frame munchboka-table-frame--align-center" style="width: 50%;"><div class="munchboka-table-scroll"><table class="munchboka-table" data-katex="true"><thead><tr><th scope="col" class="munchboka-table-label munchboka-table-align-center">$n$</th><th scope="col" class="munchboka-table-label munchboka-table-align-center">$a_n = 2n - 1$</th></tr></thead><tbody><tr><td class="munchboka-table-align-center">$1$</td><td class="munchboka-table-align-center">$2 \cdot 1 - 1 = 1$</td></tr><tr><td class="munchboka-table-align-center">$2$</td><td class="munchboka-table-align-center">$2 \cdot 2 - 1 = 3$</td></tr><tr><td class="munchboka-table-align-center">$3$</td><td class="munchboka-table-align-center">$2 \cdot 3 - 1 = 5$</td></tr><tr><td class="munchboka-table-align-center">$4$</td><td class="munchboka-table-align-center">$2 \cdot 4 - 1 = 7$</td></tr><tr><td class="munchboka-table-align-center">$5$</td><td class="munchboka-table-align-center">$2 \cdot 5 - 1 = 9$</td></tr></tbody></table></div></div></div>
+<div class="munchboka-table-frame munchboka-table-frame--align-center" style="width: 50%;"><div class="munchboka-table-scroll"><table class="munchboka-table" data-katex="true"><thead><tr><th scope="col" class="munchboka-table-label munchboka-table-align-center">$n$</th><th scope="col" class="munchboka-table-label munchboka-table-align-center">$a_n = 2n - 1$</th></tr></thead><tbody><tr><td class="munchboka-table-align-center">$1$</td><td class="munchboka-table-align-center">$2 \cdot 1 + 3 = 5$</td></tr><tr><td class="munchboka-table-align-center">$2$</td><td class="munchboka-table-align-center">$2 \cdot 2 + 3 = 7$</td></tr><tr><td class="munchboka-table-align-center">$3$</td><td class="munchboka-table-align-center">$2 \cdot 3 + 3 = 9$</td></tr><tr><td class="munchboka-table-align-center">$4$</td><td class="munchboka-table-align-center">$2 \cdot 4 + 3 = 11$</td></tr><tr><td class="munchboka-table-align-center">$5$</td><td class="munchboka-table-align-center">$2 \cdot 5 + 3 = 13$</td></tr></tbody></table></div></div></div>
 <p>Altså er de fem første leddene i følgen gitt ved</p>
 <div class="math notranslate nohighlight">
 \[
-1, 3, 5, 7, 9
+5, 7, 9, 11, 13
 \]</div>
 <p>som er de fem første oddetallene.</p>
 </div>
@@ -910,7 +915,7 @@ a_4 &amp;= 2 a_3 + 1 = 2 \cdot 19 + 1 = 39
 \[
 S_N = a_1 + a_2 + a_3 + \ldots + a_N
 \]</div>
-<p>Vi kaller <span class="math notranslate nohighlight">\(S_N\)</span> for <strong>delsummen</strong> (med <span class="math notranslate nohighlight">\(N\)</span> ledd) til rekka</p>
+<p>Vi kaller <span class="math notranslate nohighlight">\(S_N\)</span> for <strong>delsummen</strong> (med <span class="math notranslate nohighlight">\(N\)</span> ledd) til rekka <span class="math notranslate nohighlight">\(S\)</span> som har uendelig mange ledd:</p>
 <div class="math notranslate nohighlight">
 \[
 S = a_1 + a_2 + a_3 + \ldots
@@ -965,12 +970,17 @@ S_5 = 1 + 4 + 9 + 16 + 25
 <section class="summary-section" id="summary-Summetegn">
 <h3>Summetegn<a class="headerlink" href="#summary-Summetegn" title="Link to this heading">#</a></h3>
 <div class="summary-body docutils container">
-<p>En rekke <span class="math notranslate nohighlight">\(S_N = a_1 + a_2 + a_3 + \ldots + a_N\)</span> kan skrives som</p>
+<p>En rekke</p>
+<div class="math notranslate nohighlight">
+\[
+S_N = a_1 + a_2 + a_3 + \ldots + a_N
+\]</div>
+<p>kan skrives med summetegn som følger:</p>
 <div class="math notranslate nohighlight">
 \[
 S_N = \sum_{n=1}^N a_n
 \]</div>
-<p>der notasjonen forteller oss at vi skal plusse sammen leddene <span class="math notranslate nohighlight">\(a_n\)</span> for <span class="math notranslate nohighlight">\(n = 1, 2, 3, \ldots, N\)</span>.</p>
+<p>der notasjonen forteller oss at vi skal plusse sammen leddene <span class="math notranslate nohighlight">\(a_n\)</span> for <span class="math notranslate nohighlight">\(n = 1, 2, 3, \ldots, N\)</span>. Vi kaller <span class="math notranslate nohighlight">\(n\)</span> for <em>summeindeksen</em>. Vi kaller <span class="math notranslate nohighlight">\(n = 1\)</span> og <span class="math notranslate nohighlight">\(n = N\)</span> for <em>summasjonsgrenser</em>.</p>
 </div>
 </section>
 <hr class="docutils" />
@@ -1003,36 +1013,35 @@ S_4 &amp;= \sum_{n = 1}^4 (2 \cdot \textcolor{red}{n} + 1) \\
 </div>
 </section>
 <hr class="docutils" />
+<p>Noen ganger kan det være nyttig å bytte opp på summeindeksen og summasjonsgrenser for å skrive rekka på enklere måte.</p>
 <section class="example-section" id="example-Eksempel-5">
 <h3>Eksempel 5<a class="headerlink" href="#example-Eksempel-5" title="Link to this heading">#</a></h3>
 <div class="example-body docutils container">
-<p>Skriv rekken nedenfor med summetegn:</p>
+<p>En rekke er gitt ved</p>
 <div class="math notranslate nohighlight">
 \[
-S = 1 + 4 + 9 + 16 + 25
+S = \sum_{n = 1}^5 (n - 1)^2
 \]</div>
+<p>Skriv om rekka slik at summeindeksen starter på <span class="math notranslate nohighlight">\(0\)</span>.</p>
 <div class="solution-2 is-open docutils container">
 <button class="solution-2-toggle" aria-expanded="true" data-label="Vis løsningsforslag">Skjul løsningsforslag</button><div class="solution-2-content docutils container">
-<p>Vi kan merke oss at leddene i rekka er tallfølgen</p>
+<p>Vi har at rekka går fra <span class="math notranslate nohighlight">\(n = 1\)</span> til <span class="math notranslate nohighlight">\(n = 5\)</span>. Setter vi <span class="math notranslate nohighlight">\(k = n - 1\)</span> som en <em>ny</em> summeindeks, vil rekka i stedet gå fra <span class="math notranslate nohighlight">\(k = 0\)</span> til <span class="math notranslate nohighlight">\(k = 4\)</span>. Vi har at</p>
 <div class="math notranslate nohighlight">
 \[
-1, 4, 9, 16, 25 = 1^2, 2^2, 3^2, 4^2, 5^2
+k = n - 1 \liff n = k + 1
 \]</div>
-<p>Dermed kan vi skrive om rekka som følger</p>
+<p>Som gir oss at</p>
 <div class="math notranslate nohighlight">
 \[
-S = 1^2 + 2^2 + 3^2 + 4^2 + 5^2 = \sum_{n = 1}^5 n^2
-\]</div>
-<p>der vi har brukt at hvert ledd er gitt ved</p>
-<div class="math notranslate nohighlight">
-\[
-a_n = n^2 \qfor n = 1, 2, 3, 4, 5
+S = \sum_{n = 1}^5 (n - 1)^2 = \sum_{k = 0}^4 (\underbrace{k + 1}_{n} - 1)^2 = \sum_{k = 0}^4 k^2
 \]</div>
 </div>
 </div>
 </div>
 </section>
 </section>
+<div class="toctree-wrapper compound">
+</div>
 </section>
 
     <script type="text/x-thebe-config">
@@ -1065,6 +1074,24 @@ a_n = n^2 \qfor n = 1, 2, 3, 4, 5
                 <footer class="prev-next-footer d-print-none">
                   
 <div class="prev-next-area">
+    <a class="left-prev"
+       href="../../trigonometri/sammendrag/teori.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title"><span class="section-number">12. </span>Sammendrag: Trigonometri</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="oppgaver.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Oppgaver: Følger og rekker</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
 </div>
                 </footer>
               
