@@ -1,10 +1,7 @@
 # Følger og rekker
 
-:::{goals} Læringsmål
-* Kunne veksle mellom eksplisitte summer og summetegn, og regne ut summen av rekker skrevet med summetegn. 
-* Kunne finne formelen for det $n$-te leddet i en følge.
-* Kunne finne rekursive formler for leddene i en følge.
-* Kunne finne rekursive formler for summen av rekker.
+:::{goals} 
+* utforske egenskaper ved ulike rekker og gjøre rede for praktiske anvendelser av egenskaper ved rekker
 :::
 
 
@@ -16,17 +13,22 @@ $$
 2, 4, 6, 8, 10
 $$ 
 
-en tallfølge som består av fem **ledd**. Vi kaller det første tallet $a_1$ i følgen for det første **leddet**, det andre tallet $a_2$ for det andre leddet, og så videre. Det $n$-te leddet i en følge skriver vi gjerne som $a_n$. Følgen kan bestå av endelig mange ledd, eller det kan være uendelig mange ledd. Vi kaller $n$ for **indeksen** til leddet $a_n$. 
+en tallfølge som består av fem **ledd**. Vi kaller det første tallet $a_1$ i følgen for det første **leddet**, det andre tallet $a_2$ for det andre leddet, og så videre. 
+Det $n$-te leddet i en følge skriver vi som $a_n$. Følgen kan bestå av endelig mange ledd, eller det kan være uendelig mange ledd. 
+Vi kaller $n$ for **indeksen** til det $n$-te leddet $a_n$. Fordi det er tungvint å skrive ut alle leddene i en følge $a_1, a_2, \ldots, a_n$, så har man blitt enige om at man bruker skrivemåten $\{a_n\}$ for å referere til følgen.
+
+Merk at det naturligvis er lov å bruke andre bokstaver enn $n$. Vi kan like gjerne bruke $m$ eller $k$ når vi skriver følgen.
 
 
 :::::::::::::::{summary} Følger
-En (tall)følge $\{a_n\}_{n=1}^N$ er en ordnet liste med tall som følger et bestemt mønster. Det $n$-te leddet i en følge skriver vi som $a_n$, og skriver følgen som
+En følge $\{a_n\}$ er en ordnet liste med tall som følger et bestemt mønster. Det $n$-te leddet i en følge skriver vi som $a_n$, og skriver følgen som
 
 $$
-a_1, \, a_2, \, a_3, \, \ldots, \, a_N
+a_1, \, a_2, \, a_3, \, \ldots,
 $$
 
-> Når verdiene som $n$ kan ha i en følge er underforstått, så skriver vi ofte bare $\{a_n\}$ for å betegne følgen.
+Dersom følgen har $N$ ledd, så skriver vi noen ganger $\{a_n\}_{n=1}^N$ for å angi at indeksen går fra $n = 1$ til $n = N$.
+
 
 
 :::::::::::::::
@@ -50,7 +52,7 @@ columns: 6
 **Partallene**
 ^^^
 $$
-2, 4, 6, 8, 10, \ldots, 2n, \ldots
+\{2n\} = 2, 4, 6, 8, 10, \ldots, 
 $$
 
 ::::::
@@ -62,7 +64,7 @@ columns: 6
 **Oddetallene**
 ^^^
 $$
-1, 3, 5, 7, 9, \ldots, 2n-1, \ldots
+\{2m - 1\} = 1, 3, 5, 7, 9, \ldots,
 $$
 
 ::::::
@@ -75,7 +77,7 @@ columns: 6
 **Kvadrattallene**
 ^^^
 $$
-1, 4, 9, 16, 25, \ldots, n^2, \ldots
+\{k^2\} = 1, 4, 9, 16, 25, \ldots,
 $$
 
 ::::::
@@ -85,10 +87,10 @@ $$
 ---
 columns: 6
 ---
-**Fibonaccitallene**
+**Stambrøkene**
 ^^^
 $$
-1, 1, 2, 3, 5, 8, 13, \ldots
+\left\{\dfrac{1}{\ell}\right\} = 1, \frac{1}{2}, \frac{1}{3}, \frac{1}{4}, \ldots
 $$
 
 ::::::
@@ -99,7 +101,7 @@ $$
 
 
 :::::::::::::::{summary} Representasjoner av følger
-Følger kan representeres på to måter med
+Leddene i en følge kan representeres på to måter med
 
 1. en **eksplisitt formel** som gir verdien til det $n$-te leddet direkte.
 2. en **rekursjonsformel** som forteller hvordan vi finner det neste leddet dersom vi kjenner verdien til det forrige leddet.
@@ -147,7 +149,7 @@ $$
 En følge $\{a_n\}$ er gitt ved den eksplisitte formelen 
 
 $$
-a_n = 2n - 1 \qfor n = 1, 2, 3, \ldots
+a_n = 2n + 3 \qfor n = 1, 2, 3, \ldots
 $$
 
 Finn de fem første leddene i følgen.
@@ -162,17 +164,17 @@ Vi regner ut verdiene i følgen for $n = 1, 2, 3, 4, 5$
 :::{table}
 width: 50%
 labels: $n$, $a_n = 2n - 1$
-$1$, $2 \cdot 1 - 1 = 1$
-$2$, $2 \cdot 2 - 1 = 3$
-$3$, $2 \cdot 3 - 1 = 5$
-$4$, $2 \cdot 4 - 1 = 7$
-$5$, $2 \cdot 5 - 1 = 9$
+$1$, $2 \cdot 1 + 3 = 5$
+$2$, $2 \cdot 2 + 3 = 7$
+$3$, $2 \cdot 3 + 3 = 9$
+$4$, $2 \cdot 4 + 3 = 11$
+$5$, $2 \cdot 5 + 3 = 13$
 :::
 
 Altså er de fem første leddene i følgen gitt ved 
 
 $$
-1, 3, 5, 7, 9
+5, 7, 9, 11, 13
 $$
 
 som er de fem første oddetallene.
@@ -229,7 +231,7 @@ $$
 S_N = a_1 + a_2 + a_3 + \ldots + a_N
 $$
 
-Vi kaller $S_N$ for **delsummen** (med $N$ ledd) til rekka
+Vi kaller $S_N$ for **delsummen** (med $N$ ledd) til rekka $S$ som har uendelig mange ledd:
 
 $$
 S = a_1 + a_2 + a_3 + \ldots
@@ -290,13 +292,21 @@ Vi bruker ofte summetegnet $\sum$ til å skrive rekker på en mer kompakt måte.
 
 
 :::::::::::::::{summary} Summetegn
-En rekke $S_N = a_1 + a_2 + a_3 + \ldots + a_N$ kan skrives som
+
+
+En rekke 
+
+$$
+S_N = a_1 + a_2 + a_3 + \ldots + a_N
+$$ 
+
+kan skrives med summetegn som følger:
 
 $$
 S_N = \sum_{n=1}^N a_n
 $$
 
-der notasjonen forteller oss at vi skal plusse sammen leddene $a_n$ for $n = 1, 2, 3, \ldots, N$.
+der notasjonen forteller oss at vi skal plusse sammen leddene $a_n$ for $n = 1, 2, 3, \ldots, N$. Vi kaller $n$ for *summeindeksen*. Vi kaller $n = 1$ og $n = N$ for *summasjonsgrenser*.
 :::::::::::::::
 
 
@@ -339,34 +349,35 @@ $$
 
 
 
+Noen ganger kan det være nyttig å bytte opp på summeindeksen og summasjonsgrenser for å skrive rekka på enklere måte. 
+
+
 :::::::::::::::{example} Eksempel 5
-Skriv rekken nedenfor med summetegn:
+En rekke er gitt ved 
 
 $$
-S = 1 + 4 + 9 + 16 + 25
+S = \sum_{n = 1}^5 (n - 1)^2
 $$
+
+
+Skriv om rekka slik at summeindeksen starter på $0$.
 
 
 ::::{solution}
 ---
 open:
 ---
-Vi kan merke oss at leddene i rekka er tallfølgen
+Vi har at rekka går fra $n = 1$ til $n = 5$. Setter vi $k = n - 1$ som en *ny* summeindeks, vil rekka i stedet gå fra $k = 0$ til $k = 4$. Vi har at 
 
 $$
-1, 4, 9, 16, 25 = 1^2, 2^2, 3^2, 4^2, 5^2
+k = n - 1 \liff n = k + 1
 $$
 
-Dermed kan vi skrive om rekka som følger
+Som gir oss at 
 
 $$
-S = 1^2 + 2^2 + 3^2 + 4^2 + 5^2 = \sum_{n = 1}^5 n^2
-$$
-
-der vi har brukt at hvert ledd er gitt ved
-
-$$
-a_n = n^2 \qfor n = 1, 2, 3, 4, 5
+S = \sum_{n = 1}^5 (n - 1)^2 = \sum_{k = 0}^4 (\underbrace{k + 1}_{n} - 1)^2 = \sum_{k = 0}^4 k^2
 $$
 ::::
+
 :::::::::::::::
