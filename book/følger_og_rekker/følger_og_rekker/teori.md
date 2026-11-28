@@ -7,13 +7,13 @@
 
 ## Følger
 
-En **følge** er en ordnet liste med tall som følger et bestemt mønster. For eksempel er 
+En **følge** er en ordnet liste med tall. Som oftest har følgen et bestemt mønster, men det må den ikke nødvendigvis ha. I R2 så kommer vi likevel til å jobbe med følger som har bestemte mønsteret. For eksempel er 
 
 $$
 2, 4, 6, 8, 10
 $$ 
 
-en tallfølge som består av fem **ledd**. Vi kaller det første tallet $a_1$ i følgen for det første **leddet**, det andre tallet $a_2$ for det andre leddet, og så videre. 
+en følge som består av fem **ledd**. Vi kaller det første tallet $a_1$ i følgen for det første **leddet**, det andre tallet $a_2$ for det andre leddet, og så videre. 
 Det $n$-te leddet i en følge skriver vi som $a_n$. Følgen kan bestå av endelig mange ledd, eller det kan være uendelig mange ledd. 
 Vi kaller $n$ for **indeksen** til det $n$-te leddet $a_n$. Fordi det er tungvint å skrive ut alle leddene i en følge $a_1, a_2, \ldots, a_n$, så har man blitt enige om at man bruker skrivemåten $\{a_n\}$ for å referere til følgen.
 
