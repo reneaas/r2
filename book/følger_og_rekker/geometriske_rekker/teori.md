@@ -251,10 +251,10 @@ S &= 1 + 2 + 4 + 8 + 16 + \ldots + 1024 \\
 \end{align*}
 $$
 
-Trekker vi den siste likningen fra den første likningen får vi:
+Trekker vi den første likningen fra den andre likningen får vi:
 
 $$
-2S - S = 2 + 4 + 8 + 16 + \ldots + 1024 + 2048 - \left( 1 + 2 + 4 + 8 + 16 + \ldots + 1024 \right)
+2S - S = 2 + 4 + 8 + 16 + \ldots + 1024 + 2048 \\ - \left( 1 + 2 + 4 + 8 + 16 + \ldots + 1024 \right)
 $$
 
 som vi kan skrive som
@@ -318,7 +318,7 @@ $$
 k \cdot S_n = ak + ak^2 + \ldots + ak^{n - 1} + ak^n
 $$
 
-Trekker vi den første likningen fra den siste likningen får vi:
+Trekker vi den andre likningen fra den første likningen får vi:
 
 $$
 S_n - k \cdot S_n = a + ak + ak^2 + \ldots + ak^{n - 1} - \left( ak + ak^2 + \ldots + ak^{n - 1} + ak^n \right)
@@ -439,7 +439,7 @@ $$
 
 
 ## Uendelige geometriske rekker
-Som vi så i eksempel 1 og 2, så kan en geometrisk rekke også ha uendelig mange ledd. I mange situasjoner vil rekka nærme seg et bestemt tall, og da sier vi at rekka **konvergerer** – eller kaller rekka for **konvergent**. Hvis summen av rekka går mot $\pm \infty$, så sier vi at rekka **divergerer** – eller kaller rekka for **divergent**.
+Som vi så i eksempel 1 og 2, så kan en geometrisk rekke også ha uendelig mange ledd. I mange situasjoner vil rekka nærme seg et bestemt tall, og da sier vi at rekka **konvergerer** og kaller rekka for **konvergent**. Hvis summen av rekka ikke nærmer seg noe bestemt tall, så sier vi at rekka **divergerer** og kaller rekka for **divergent**.
 
 
 :::::::::::::::{summary} Uendelige geometriske rekker

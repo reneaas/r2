@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-11-28T16:32:26.256624</dc:date>
+    <dc:date>2026-11-29T15:02:29.336875</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -41,7 +41,7 @@ z
    </g>
    <g id="FillBetweenPolyCollection_1">
     <defs>
-     <path id="m1403bb2ea7" d="M 73.114286 -73.225357 
+     <path id="mc5cad7c572" d="M 73.114286 -73.225357 
 L 73.114286 -73.225357 
 L 73.121893 -73.240598 
 L 73.1295 -73.255837 
@@ -32814,8 +32814,8 @@ L 73.114286 -198.076071
 z
 "/>
     </defs>
-    <g clip-path="url(#pb31de36667)">
-     <use xlink:href="#m1403bb2ea7" x="0" y="345.6" style="fill: #0072b2; fill-opacity: 0.2"/>
+    <g clip-path="url(#p456bc5297f)">
+     <use xlink:href="#mc5cad7c572" x="0" y="345.6" style="fill: #0072b2; fill-opacity: 0.2"/>
     </g>
    </g>
    <g id="matplotlib.axis_1">
@@ -32906,26 +32906,26 @@ z
    </g>
    <g id="line2d_1">
     <defs>
-     <path id="m6ad168c0cb" d="M 3 0 
+     <path id="m803021568c" d="M 3 0 
 L -3 -3 
 L -3 3 
 z
 " style="stroke: #000000; stroke-linejoin: miter"/>
     </defs>
     <g>
-     <use xlink:href="#m6ad168c0cb" x="447" y="147.523929" style="stroke: #000000; stroke-linejoin: miter"/>
+     <use xlink:href="#m803021568c" x="447" y="147.523929" style="stroke: #000000; stroke-linejoin: miter"/>
     </g>
    </g>
    <g id="line2d_2">
     <defs>
-     <path id="m26455175b1" d="M 0 -3 
+     <path id="m6a5bcf5d96" d="M 0 -3 
 L -3 3 
 L 3 3 
 z
 " style="stroke: #000000; stroke-linejoin: miter"/>
     </defs>
     <g>
-     <use xlink:href="#m26455175b1" x="73.114286" y="22.673214" style="stroke: #000000; stroke-linejoin: miter"/>
+     <use xlink:href="#m6a5bcf5d96" x="73.114286" y="22.673214" style="stroke: #000000; stroke-linejoin: miter"/>
     </g>
    </g>
    <g id="line2d_3">
@@ -32982,7 +32982,7 @@ L 393.004175 132.504065
 L 426.688806 134.083858 
 L 447.045643 135.094303 
 L 447.045643 135.094303 
-" clip-path="url(#pb31de36667)" style="fill: none; stroke: #0072b2; stroke-width: 2.5; stroke-linecap: square"/>
+" clip-path="url(#p456bc5297f)" style="fill: none; stroke: #0072b2; stroke-width: 2.5; stroke-linecap: square"/>
    </g>
    <g id="patch_3">
     <path d="M 73.114286 334.8 
@@ -33065,7 +33065,7 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="pb31de36667">
+  <clipPath id="p456bc5297f">
    <rect x="10.8" y="22.673214" width="436.2" height="312.126786"/>
   </clipPath>
  </defs>

@@ -82,13 +82,13 @@ $$
 :::::::::::::::{exercise} Oppgave 2
 
 :::::::::::::{part} a
-En artimetisk følge $\{a_n\}$ er gitt ved 
+En aritmetisk følge $\{a_n\}$ er gitt ved 
 
 $$
 3, 8, 13, 18, 23, \ldots
 $$
 
-Finn en eksplisitt formel $a_n$.
+Finn en eksplisitt formel for $a_n$.
 
 :::::{answer}
 $$
@@ -113,7 +113,7 @@ $$
 50, 45, 40, 35, 30, \ldots
 $$
 
-Finn en eksplisitt formel $b_n$.
+Finn en eksplisitt formel for $b_n$.
 
 
 :::::{answer}
@@ -140,7 +140,7 @@ $$
 -10, -3, 4, 11, 18, \ldots
 $$
 
-Finn en eksplisitt formel $c_n$.
+Finn en eksplisitt formel for $c_n$.
 
 
 :::::{answer}
@@ -165,89 +165,8 @@ $$
 ---
 
 
+
 :::::::::::::::{exercise} Oppgave 3
-
-En aritmetisk følge $\{a_n\}$ er gitt ved
-
-$$
-1, 3, 5, 7, 9, \ldots, 99
-$$
-
-
-:::::::::::::{part} a
-Finn en eksplisitt formel for $a_n$.
-
-
-:::::{answer}
-
-$$
-a_n = 2n - 1
-$$
-
-
-::::{solution}
-Differansen i følgen er $d = 2$. Startleddet er $a_1 = 1$. Dermed kan vi skrive opp en formel for følgen som:
-
-$$
-a_n = a_1 + (n - 1)d = 1 + (n - 1) \cdot 2 = 1 + 2n - 2 = 2n - 1
-$$
-::::
-:::::
-
-:::::::::::::
-
-Rekka $S$ er gitt ved
-
-$$
-S = 1 + 3 + 5 + 7 + 9 + \ldots + 99
-$$
-
-
-:::::::::::::{part} b
-Finn summen av rekka.
-
-
-:::::{answer}
-$$
-S = 2500
-$$
-::::{solution}
-Summen av en aritmetisk rekke er 
-
-$$
-S_n = \dfrac{a_1 + a_n}{2} \cdot n
-$$
-
-Vi har at det $n$-te leddet i rekka er
-
-$$
-a_n = 2n - 1
-$$
-
-Det siste i rekka er $a_n = 99$ som gir
-
-$$
-2n - 1 = 99 \implies 2n = 100 \implies n = 50
-$$
-
-Altså er det $50$ ledd i rekka. Da blir summen lik
-
-$$
-S_{50} = \dfrac{1 + 99}{2} \cdot 50 = 50 \cdot 50 = 2500
-$$
-::::
-:::::
-
-:::::::::::::
-
-:::::::::::::::
-
-
----
-
-
-
-:::::::::::::::{exercise} Oppgave 4
 
 :::::::::::::{part} a
 En aritmetisk rekke er gitt ved
@@ -286,7 +205,7 @@ $$
 Summen av rekka er derfor
 
 $$
-S = \dfrac{a_1 + a_{17}}{2} \cdot 17 = \frac{5 + 50}{2} \cdot 17 = 26 \cdot 17 = 442
+S = \dfrac{a_1 + a_{17}}{2} \cdot 17 = \frac{2 + 50}{2} \cdot 17 = 26 \cdot 17 = 442
 $$
 
 ::::
@@ -297,48 +216,6 @@ $$
 
 
 :::::::::::::{part} b
-En aritmetisk rekke er gitt ved 
-
-$$
-S = 3 + 7 + 11 + 15 + \ldots + 99
-$$
-
-
-Bestem summen av rekka.
-
-
-:::::{answer}
-$$
-S = 1275
-$$
-
-::::{solution}
-Rekka har startledd $a_1 = 3$ med en differanse $d = 4$. Formelen for det $n$-te leddet i rekka er da
-
-$$
-a_n = 3 + 4(n - 1) = 3 + 4n - 4 = 4n - 1
-$$
-
-Det siste leddet i rekka er $a_n = 99$ som gir
-
-$$
-4n - 1 = 99 \liff 4n = 100 \liff n = 25
-$$
-
-Altså er det $25$ ledd i rekka. Summen av rekka blir derfor
-
-$$
-S = \dfrac{a_1 + a_{25}}{2} \cdot 25 = \dfrac{3 + 99}{2} \cdot 25 = 51 \cdot 25 = 1275
-$$
-
-::::
-:::::
-
-:::::::::::::
-
-
-
-:::::::::::::{part} c
 En aritmetisk rekke er gitt ved
 
 $$
@@ -379,7 +256,7 @@ $$
 :::::::::::::
 
 
-:::::::::::::{part} d
+:::::::::::::{part} c
 En aritmetisk rekke er gitt ved 
 
 $$
@@ -405,7 +282,7 @@ $$
 Det siste leddet i rekka er $a_n = 47$ som gir
 
 $$
-5n - 13 = 17 \liff 5n = 60 \liff n = 12
+5n - 13 = 47 \liff 5n = 60 \liff n = 12
 $$
 
 Altså er det $12$ ledd i rekka. Summen av rekka blir derfor
@@ -421,48 +298,6 @@ $$
 :::::::::::::
 
 
-
-:::::::::::::{part} e
-En aritmetisk rekke er gitt ved
-
-$$
-S = -3 + 0 + 3 + 6 + \ldots + 69
-$$
-
-Finn summen av rekka.
-
-
-
-:::::{answer}
-$$
-S = 825
-$$
-
-
-::::{solution}
-Rekka har startledd $a_1 = -3$ og differanse $d = 3$. Det $n$-te leddet i rekka er derfor gitt ved
-
-$$
-a_n = -3 + 3(n - 1) = -3 + 3n - 3 = 3n - 6
-$$
-
-Det siste leddet i rekka er $a_n = 69$ som gir
-
-$$
-3n - 6 = 69 \liff 3n = 75 \liff n = 25
-$$
-
-Altså er det $25$ ledd i rekka. Summen av rekka blir derfor
-
-$$
-S = \dfrac{a_1 + a_{25}}{2} \cdot 25 = \dfrac{-3 + 69}{2} \cdot 25 = \dfrac{66}{2} \cdot 25 = 33 \cdot 25 = 825
-$$
-::::
-:::::
-
-
-:::::::::::::
-
 :::::::::::::::
 
 
@@ -472,40 +307,12 @@ $$
 
 
 
-:::::::::::::::{exercise} Oppgave 5
+:::::::::::::::{exercise} Oppgave 4
 For en aritmetisk følge $\{a_n\}$ gjelder
 
 $$
 a_{n + 1} - a_n = 5 \qog a_1 = 3
 $$
-
-
-:::::::::::::{part} a
-Finn $a_5$.
-
-
-:::::{answer}
-$$
-a_5 = 23
-$$
-
-::::{solution}
-Den rekursive formelen forteller oss at differansen i følgen er $d = 5$. Startleddet er $a_1 = 3$ som gir at formelen for det $n$-te leddet er
-
-$$
-a_n = 3 + 5(n - 1) = 3 + 5n - 5 = 5n - 2
-$$
-
-Vi setter inn $n = 5$: 
-
-$$
-a_5 = 5 \cdot 5 - 2 = 25 - 2 = 23
-$$
-::::
-
-:::::
-
-:::::::::::::
 
 En rekke er gitt ved 
 
@@ -513,7 +320,7 @@ $$
 S = a_1 + a_2 + a_3 + \ldots + a_{30}
 $$
 
-:::::::::::::{part} b
+:::::::::::::{part} a
 Finn summen av rekka. 
 
 
@@ -523,10 +330,10 @@ S = 2265
 $$
 
 ::::{solution}
-Fra oppgave **a** vet vi at 
+Siden $a_{n + 1} - a_n = 5$ er $d = 5$ og $a_1 = 3$ som gir at 
 
 $$
-a_n = 5n - 2
+a_n = a_1 + d(n - 1) = 3 + 5(n - 1) = 5n - 2
 $$
 
 Det siste leddet i rekka blir da 
@@ -554,7 +361,7 @@ R = a_1 + a_3 + a_5 + \ldots + a_{29}
 $$
 
 
-:::::::::::::{part} c
+:::::::::::::{part} b
 Bestem $R$.
 
 
@@ -587,7 +394,7 @@ $$
 ---
 
 
-:::::::::::::::{exercise} Oppgave 6
+:::::::::::::::{exercise} Oppgave 5
 :::::::::::::{part} a
 I en aritmetisk følge $\{a_n\}$ er $a_5 - a_1 = 12$ og $a_1 = 3$.
 
@@ -713,7 +520,7 @@ $$
 
 
 
-:::::::::::::::{exercise} Oppgave 7
+:::::::::::::::{exercise} Oppgave 6
 Ta quizen!
 
 ::::::::{quiz-2}
@@ -872,7 +679,7 @@ $$
 
 
 
-:::::::::::::::{exercise} Oppgave 8
+:::::::::::::::{exercise} Oppgave 7
 I en aritmetisk følge $\{a_n\}$ er 
 
 $$
@@ -973,7 +780,7 @@ $$
 ---
 
 
-:::::::::::::::{exercise} Oppgave 9
+:::::::::::::::{exercise} Oppgave 8
 En aritmetisk følge $\{a_n\}$ tilfredsstiller
 
 $$
@@ -1089,7 +896,7 @@ $$
 
 
 
-:::::::::::::::{exercise} Oppgave 10
+:::::::::::::::{exercise} Oppgave 9
 I en aritmetisk følge $\{a_n\}$ er
 
 $$
@@ -1183,7 +990,7 @@ $$
 
 
 
-:::::::::::::::{exercise} Oppgave 11
+:::::::::::::::{exercise} Oppgave 10
 I en aritmetisk følge $\{a_n\}$ er
 
 $$
@@ -1285,7 +1092,7 @@ Altså er det $20$ ledd i rekka.
 ---
 
 
-:::::::::::::::{exercise} Oppgave 12
+:::::::::::::::{exercise} Oppgave 11
 I en aritmetisk følge $\{a_n\}$ er
 
 $$
@@ -1376,7 +1183,7 @@ $$
 
 
 
-:::::::::::::::{exercise} Oppgave 13
+:::::::::::::::{exercise} Oppgave 12
 En rekke er gitt ved 
 
 $$
@@ -1473,7 +1280,7 @@ Vi har at
 
 $$
 \begin{align*}
-R &= \log_2 \left(2 \cdot 4 \cdot 8 \cdot \ldots \cdot 8192\right) \\
+L &= \log_2 \left(2 \cdot 4 \cdot 8 \cdot \ldots \cdot 8192\right) \\
 \\
 &= \log_2 2 + \log_2 4 + \log_2 8 + \ldots + \log_2 8192 \\
 \\
@@ -1497,7 +1304,7 @@ $$
 ---
 
 
-:::::::::::::::{exercise} Oppgave 14
+:::::::::::::::{exercise} Oppgave 13
 I en aritmetisk følge $\{a_n\}$ er $a_3 = 8$.
 
 
@@ -1525,7 +1332,7 @@ Dermed blir summen
 
 $$
 \begin{align*}
-a_1 + a_2 + a_3 &= (a_1 + a_5) + a_3 \\
+a_1 + a_3 + a_5 &= (a_1 + a_5) + a_3 \\
 \\
 &= 2a_3 + a_3 \\
 \\
@@ -1560,7 +1367,7 @@ $$
 
 ::::{solution}
 Vi har at 
-* gjennomnittet av $a_1$ og $a_5$ er lik $a_3$. 
+* gjennomnsittet av $a_1$ og $a_5$ er lik $a_3$. 
 * gjennomsnittet av $a_2$ og $a_4$ er lik $a_3$. 
 
 Da får vi at

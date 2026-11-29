@@ -86,15 +86,15 @@ parts:
       - file: book/følger_og_rekker/følger_og_rekker/oppgaver.md
         title: Oppgaver
 
-    # - file: book/følger_og_rekker/aritmetiske_rekker/teori.md
-    #   sections:
-    #   - file: book/følger_og_rekker/aritmetiske_rekker/oppgaver.md
-    #     title: Oppgaver
+    - file: book/følger_og_rekker/aritmetiske_rekker/teori.md
+      sections:
+      - file: book/følger_og_rekker/aritmetiske_rekker/oppgaver.md
+        title: Oppgaver
     
-    # - file: book/følger_og_rekker/geometriske_rekker/teori.md
-    #   sections:
-    #   - file: book/følger_og_rekker/geometriske_rekker/oppgaver.md
-    #     title: Oppgaver
+    - file: book/følger_og_rekker/geometriske_rekker/teori.md
+      sections:
+      - file: book/følger_og_rekker/geometriske_rekker/oppgaver.md
+        title: Oppgaver
 
 
     # - file: book/følger_og_rekker/programmering/teori.md

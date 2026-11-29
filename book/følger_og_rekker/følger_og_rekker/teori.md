@@ -7,7 +7,7 @@
 
 ## Følger
 
-En **følge** er en ordnet liste med tall. Som oftest har følgen et bestemt mønster, men det må den ikke nødvendigvis ha. I R2 så kommer vi likevel til å jobbe med følger som har bestemte mønsteret. For eksempel er 
+En **følge** er en ordnet liste med tall. Som oftest har følgen et bestemt mønster, men det må den ikke nødvendigvis ha. I R2 kommer vi likevel til å jobbe med følger som har bestemte mønstre. For eksempel er 
 
 $$
 2, 4, 6, 8, 10
@@ -350,7 +350,7 @@ $$
 
 
 
-Noen ganger kan det være nyttig å bytte opp på summeindeksen og summasjonsgrenser for å skrive rekka på enklere måte. 
+Noen ganger kan det være nyttig å bytte om på summeindeksen og summasjonsgrenser for å skrive rekka en på enklere måte. 
 
 
 :::::::::::::::{example} Eksempel 5
@@ -374,7 +374,7 @@ $$
 k = n - 1 \liff n = k + 1
 $$
 
-Som gir oss at 
+Dette gir oss at 
 
 $$
 S = \sum_{n = 1}^5 (n - 1)^2 = \sum_{k = 0}^4 (\underbrace{k + 1}_{n} - 1)^2 = \sum_{k = 0}^4 k^2
