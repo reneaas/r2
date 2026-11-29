@@ -274,7 +274,7 @@ $$
 Hvis vi da lager oss en følge $\{c_n\}$ som er summen av de to følgende, så får vi
 
 $$
-a_1 + a_n, a_2 + a_{n - 1}, \ldots, a_{n - 1} + a_n, a_n + a_1
+a_1 + a_n, a_2 + a_{n - 1}, \ldots, a_{n - 1} + a_2, a_n + a_1
 $$
 
 
@@ -327,7 +327,7 @@ $$
 En aritmetisk rekke $S$ er gitt ved
 
 $$
-S = 1 + 5 + 9 + 14 + 19 + \ldots + 77
+S = 1 + 5 + 9 + 13 + 17 + \ldots + 77
 $$
 
 Finn summen av rekka.
@@ -421,7 +421,7 @@ $$
 ---
 
 
-:::::::::::::::{exercise} Underveisoppgave 4
+:::::::::::::::{exercise} Underveisoppgave 3
 ::::::::{quiz-2}
 :::::::{quiz-question}
 La $\{a_n\}$ være en aritmetisk følge. Hvilket alternativ er riktig?
