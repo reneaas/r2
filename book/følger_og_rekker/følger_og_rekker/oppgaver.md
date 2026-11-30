@@ -20,17 +20,22 @@ $$
 $$
 
 ::::{solution}
-:::{table}
----
-width: 60%
----
-labels: $n$, $a_n = 2^{n + 1}$
-$1$, $2^{1 + 1} = 4$
-$2$, $2^{2 + 1} = 8$
-$3$, $2^{3 + 1} = 16$
-$4$, $2^{4 + 1} = 32$
-$5$, $2^{5 + 1} = 64$
-:::
+
+$$
+\begin{align*}
+a_1 &= 2^{1 + 1} = 4 \\
+\\
+a_2 &= 2^{2 + 1} = 8 \\
+\\
+a_3 &= 2^{3 + 1} = 16 \\
+\\
+a_4 &= 2^{4 + 1} = 32 \\
+\\
+a_5 &= 2^{5 + 1} = 64 \\
+\end{align*}
+$$
+
+
 
 Dermed er de fem første leddene i følgen
 
@@ -60,17 +65,20 @@ $$
 $$
 
 ::::{solution}
-:::{table}
----
-width: 60%
----
-labels: $m$, $b_m = \dfrac{1}{m + 1}$
-$1$, $\dfrac{1}{1 + 1} = \dfrac{1}{2}$
-$2$, $\dfrac{1}{2 + 1} = \dfrac{1}{3}$
-$3$, $\dfrac{1}{3 + 1} = \dfrac{1}{4}$
-$4$, $\dfrac{1}{4 + 1} = \dfrac{1}{5}$
-$5$, $\dfrac{1}{5 + 1} = \dfrac{1}{6}$
-:::
+
+$$
+\begin{align*}
+b_1 &= \dfrac{1}{1 + 1} = \dfrac{1}{2} \\
+\\
+b_2 &= \dfrac{1}{2 + 1} = \dfrac{1}{3} \\
+\\
+b_3 &= \dfrac{1}{3 + 1} = \dfrac{1}{4} \\
+\\
+b_4 &= \dfrac{1}{4 + 1} = \dfrac{1}{5} \\
+\\
+b_5 &= \dfrac{1}{5 + 1} = \dfrac{1}{6}
+\end{align*}
+$$
 
 Altså er de fem første leddene i følgen
 
@@ -101,17 +109,19 @@ $$
 $$
 
 ::::{solution}
-:::{table}
----
-width: 60%
----
-labels: $k$, $c_k = (k - 2)^2$
-$1$, $(1 - 2)^2 = 1$
-$2$, $(2 - 2)^2 = 0$
-$3$, $(3 - 2)^2 = 1$
-$4$, $(4 - 2)^2 = 4$
-$5$, $(5 - 2)^2 = 9$
-:::
+$$
+\begin{align*}
+c_1 &= (1 - 2)^2 = 1 \\
+\\
+c_2 &= (2 - 2)^2 = 0 \\
+\\
+c_3 &= (3 - 2)^2 = 1 \\
+\\
+c_4 &= (4 - 2)^2 = 4 \\
+\\
+c_5 &= (5 - 2)^2 = 9
+\end{align*}
+$$
 
 
 Altså er de fem første leddene i følgen
@@ -154,16 +164,17 @@ $$
 $$
 
 ::::{solution}
-:::{table}
----
-width: 60%
----
-labels: $n$, $a_n$, $a_{n + 1} = 3a_n + 2$
-$1$, $2$, $a_2 = 3\cdot 2 + 2 = 8$
-$2$, $8$, $a_3 = 3\cdot 8 + 2 = 26$
-$3$, $26$, $a_4 = 3\cdot 26 + 2 = 80$
-$4$, $80$, $a_5 = 3\cdot 80 + 2 = 242$
-:::
+$$
+\begin{align*}
+a_2 &= 3a_1 + 2 = 3\cdot 2 + 2 = 8 \\
+\\
+a_3 &= 3a_2 + 2 = 3\cdot 8 + 2 = 26 \\
+\\
+a_4 &= 3a_3 + 2 = 3\cdot 26 + 2 = 80 \\
+\\
+a_5 &= 3a_4 + 2 = 3\cdot 80 + 2 = 242
+\end{align*}
+$$
 
 Dermed er de fem første leddene i følgen 
 
@@ -194,16 +205,17 @@ $$
 $$
 
 ::::{solution}
-:::{table}
----
-width: 60%
----
-labels: $m$, $b_m$, $b_{m + 1} = \dfrac{b_m}{2}$
-$1$, $400$, $b_2 = \dfrac{400}{2} = 200$
-$2$, $200$, $b_3 = \dfrac{200}{2} = 100$
-$3$, $100$, $b_4 = \dfrac{100}{2} = 50$
-$4$, $50$, $b_5 = \dfrac{50}{2} = 25$
-:::
+$$
+\begin{align*}
+b_2 &= \dfrac{b_1}{2} = \dfrac{400}{2} = 200 \\
+\\
+b_3 &= \dfrac{b_2}{2} = \dfrac{200}{2} = 100 \\
+\\
+b_4 &= \dfrac{b_3}{2} = \dfrac{100}{2} = 50 \\
+\\
+b_5 &= \dfrac{b_4}{2} = \dfrac{50}{2} = 25
+\end{align*}
+$$
 
 Dermed er de fem første leddene i følgen 
 
@@ -545,7 +557,7 @@ $$
 $$
 
 ::::{solution}
-Vi har at 
+Vi har at $F_1 = 1$ og $F_2 = 1$. Da får vi 
 
 $$
 F_3 = F_2 + F_1 = 1 + 1 = 2
@@ -587,7 +599,7 @@ $$
 $$
 
 ::::{solution}
-Vi har at 
+Vi har at $G_1 = 2$ og $G_2 = 3$. Da får vi 
 
 $$
 G_3 = G_2 G_1 = 3 \cdot 2 = 6
