@@ -207,7 +207,7 @@ $$
 For en aritmetisk følge $\{a_n\}$ med en fast differanse $d$ mellom alle naboledd, er en rekursiv formel for leddene i følgen gitt ved
 
 $$
-a_{n + 1} - a_n = d \qfor n = 1, 2, 3, \ldots 
+a_{n + 1} = a_n + d \qfor n = 1, 2, 3, \ldots 
 $$
 :::::::::::::::
 
