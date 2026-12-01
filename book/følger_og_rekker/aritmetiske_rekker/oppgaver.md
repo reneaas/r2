@@ -10,7 +10,7 @@ Finn en eksplisitt formel for $a_n$.
 
 :::::{answer}
 $$
-a_n = 5n - 3
+a_n = 5n - 3 \qfor n = 1, 2, 3, \ldots
 $$
 
 ::::{solution}
@@ -23,7 +23,7 @@ $$
 Vi har at $a_1 = 2$ og $d = 5$ som gir
 
 $$
-a_n = 2 + 5(n - 1) = 2 + 5n - 5 = 5n - 3
+a_n = 2 + 5(n - 1) = 2 + 5n - 5 = 5n - 3 \qfor n = 1, 2, 3, \ldots
 $$
 ::::
 :::::
@@ -37,7 +37,7 @@ Finn en eksplisitt formel for $b_n$.
 
 :::::{answer}
 $$
-b_n = 2n - 5
+b_n = 2n - 5 \qfor n = 1, 2, 3, \ldots
 $$
 
 ::::{solution}
@@ -46,6 +46,8 @@ Startleddet er $b_1 = -3$ og differansen er $d = 2$. Da blir
 $$
 b_n = b_1 + d(n - 1) = -3 + 2(n - 1) = -3 + 2n - 2 = 2n - 5
 $$
+
+for $n = 1, 2, 3, \ldots$
 ::::
 
 :::::
@@ -59,7 +61,7 @@ Finn en eksplisitt formel for $c_n$.
 
 :::::{answer}
 $$
-c_n = -3n + 23
+c_n = -3n + 23 \qfor n = 1, 2, 3, \ldots
 $$
 
 ::::{solution}
@@ -68,6 +70,8 @@ Startleddet er $c_1 = 20$ og differansen er $d = -3$. Da blir formelen for det $
 $$
 c_n = c_1 + d(n - 1) = 20 - 3(n - 1) = 20 - 3n + 3 = -3n + 23
 $$
+
+for $n = 1, 2, 3, \ldots$
 ::::
 :::::
 
@@ -273,7 +277,7 @@ S = 234
 $$
 
 ::::{solution}
-Rekka har startled $a_1 = -8$ og differanse $d = 5$. Det $n$-te leddet i rekka er derfor gitt ved
+Rekka har startledd $a_1 = -8$ og differanse $d = 5$. Det $n$-te leddet i rekka er derfor gitt ved
 
 $$
 a_n = -8 + 5(n - 1) = -8 + 5n - 5 = 5n - 13
@@ -395,122 +399,118 @@ $$
 
 
 :::::::::::::::{exercise} Oppgave 5
-:::::::::::::{part} a
-I en aritmetisk følge $\{a_n\}$ er $a_5 - a_1 = 12$ og $a_1 = 3$.
+For en aritmetisk følge $\{a_n\}$ er
 
-Bestem en eksplisitt formel for $a_n$.
+$$
+a_7 - a_2 = 20 \qog a_3 = 5
+$$
+
+En rekke $S$ er gitt ved 
+
+$$
+S = a_1 + a_2 + a_3 + \ldots + a_{50}
+$$
+
+:::::::::::::{part} a
+Bestem $S$.
+
 
 :::::{answer}
 $$
-a_n = 3n
+S = 4750
 $$
 
 ::::{solution}
-Startleddet er $a_1 = 3$. Differansen $d$ vil tilfredsstille likningen
+Siden $a_7 - a_2 = 20$ får vi at 
 
 $$
-a_5 - a_1 = 4d
+a_7 - a_2 = (7 - 2)d = 5d = 20 \limplies d = 4
 $$
 
-og siden $a_5 - a_1 = 12$, får vi
+Samtidig har vi at 
 
 $$
-4d = 12 \liff d = 3
+a_3 = 5 \limplies a_1 = 5 - 2d = 5 - 8 = -3
 $$
 
-Det betyr at formelen for det $n$-te leddet i følgen er
+Dermed er 
 
 $$
-a_n = a_1 + d(n - 1) = 3 + 3(n - 1) = 3 + 3n - 3 = 3n
+a_n = -3 + 4(n - 1) = 4n - 7
+$$
+
+Vi har derfor at 
+
+$$
+a_{50} = 4 \cdot 50 - 7 = 200 - 7 = 193
+$$
+
+som gir at summen av rekka blir
+
+
+$$
+\begin{align*}
+S &= \dfrac{a_1 + a_{50}}{2} \cdot 50 \\
+\\
+&= \dfrac{-3 + 193}{2} \cdot 50 \\
+\\
+&= \dfrac{190}{2} \cdot 50 \\
+\\
+&= 95 \cdot 50 \\
+\\
+&= 4750
+\end{align*}
 $$
 ::::
 :::::
 
+
 :::::::::::::
 
+En annen rekke $R$ er gitt ved 
+
+$$
+R = a_2 + a_4 + a_6 + \ldots + a_{50}
+$$
 
 :::::::::::::{part} b
-I en aritmetisk følge $\{b_n\}$ er $b_6 - b_3 = 15$ og $b_2 = 4$.
-
-Finn en eksplisitt formel for $b_n$.
+Bestem $R$.
 
 
 :::::{answer}
 $$
-b_n = 5n - 6
+R = 2425
 $$
+
 
 ::::{solution}
-Differansen i følgen tilfredsstiller
+Siden vi skal summere opp annenhvert ledd, så får rekka $25$ ledd. Vi har at startleddet i rekka blir:
 
 $$
-b_6 - b_3 = 3d \and b_6 - b_3 = 15
+a_2 = a_1 + d = -3 + 4 = 1. 
 $$
 
-som betyr at
+Da blir summen av rekka:
 
 $$
-3d = 15 \liff d = 5
-$$
-
-Siden $b_2 = 4$, betyr det at startleddet er 
-
-$$
-b_1 = b_2 - d = 4 - 5 = -1
-$$
-
-Dermed blir formelen for det $n$-te leddet i følgen
-
-$$
-b_n = b_1 + d(n - 1) = -1 + 5(n - 1) = -1 + 5n - 5 = 5n - 6
-$$
-::::
-:::::
-
-:::::::::::::
-
-
-
-:::::::::::::{part} c
-I en aritmetisk følge er $\{c_n\}$ gitt ved $c_7 - c_2 = 20$ og $c_3 = 5$.
-
-Finn en eksplisitt formel for $c_n$.
-
-
-:::::{answer}
-$$
-c_n = 4n - 7
-$$
-
-::::{solution}
-Differansen i følgen tilfredsstiller
-
-$$
-c_7 - c_2 = 5d \and c_7 - c_2 = 20
-$$
-
-som betyr at
-
-$$
-5d = 20 \liff d = 4
-$$
-
-Siden $c_3 = 5$, betyr det at startleddet er
-
-$$
-c_1 = c_3 - 2d = 5 - 2 \cdot 4 = 5 - 8 = -3
-$$
-
-Dermed blir formelen for det $n$-te leddet i følgen
-
-$$
-c_n = c_1 + d(n - 1) = -3 + 4(n - 1) = -3 + 4n - 4 = 4n - 7
+\begin{align*}
+R &= \dfrac{1 + 193}{2} \cdot 25 \\
+\\
+&= \dfrac{194}{2} \cdot 25 \\
+\\
+&= 97 \cdot 25 \\
+\\
+&= 2425
+\end{align*}
 $$
 ::::
 :::::
 
 
 :::::::::::::
+
+
+
 
 
 :::::::::::::::
@@ -777,116 +777,131 @@ $$
 :::::::::::::::
 
 
+
 ---
 
 
-:::::::::::::::{exercise} Oppgave 8
-En aritmetisk følge $\{a_n\}$ tilfredsstiller
 
-$$
-a_{n + 1} = a_n + 3 \qder a_1 = 2
-$$
+:::::::::::::::{exercise} Oppgave 8
+I en aritmetisk følge $\{a_n\}$ er $a_3 = 8$.
+
 
 :::::::::::::{part} a
-Finn en eksplisitt formel for $a_n$.
+Finn summen
 
+$$
+a_1 + a_3 + a_5
+$$
 
 :::::{answer}
 
 $$
-a_n = 3n - 1
+a_1 + a_3 + a_5 = 24
 $$
 
 ::::{solution}
-Fra rekursjonsformelen ser vi at differansen i følgen er $d = 3$. Startleddet er $a_1 = 2$ som betyr at 
+Leddet $a_3$ ligger midt mellom $a_1$ og $a_5$, så dermed er 
 
 $$
-a_n = 2 + 3(n - 1) = 2 + 3n - 3 = 3n - 1
+\dfrac{a_1 + a_5}{2} = a_3 \liff a_1 + a_5 = 2a_3
+$$
+
+Dermed blir summen 
+
+$$
+\begin{align*}
+a_1 + a_3 + a_5 &= (a_1 + a_5) + a_3 \\
+\\
+&= 2a_3 + a_3 \\
+\\
+&= 3a_3 \\
+\\
+&= 3 \cdot 8 \\
+\\
+&= 24
+\end{align*}
 $$
 ::::
+
+
 :::::
 
 :::::::::::::
 
-En rekke $S$ er gitt ved 
-
-$$
-S = \sum_{n = 1}^{20} a_n
-$$
 
 
 :::::::::::::{part} b
-Bestem $S$.
+Finn summen
+
+$$
+a_1 + a_2 + a_3 + a_4 + a_5
+$$
 
 
 :::::{answer}
 $$
-S = 610
+a_1 + a_2 + a_3 + a_4 + a_5 = 40
+$$
+
+::::{solution}
+Vi har at 
+* gjennomsittet av $a_1$ og $a_5$ er lik $a_3$. 
+* gjennomsnittet av $a_2$ og $a_4$ er lik $a_3$. 
+
+Da får vi at
+
+$$
+a_1 + a_5 = 2a_3 \and a_2 + a_4 = 2a_3
+$$
+
+Dermed blir summen 
+
+$$
+a_1 + a_2 + a_3 + a_4 + a_5 = 5a_3 = 5 \cdot 8 = 40
+$$
+::::
+:::::
+
+
+:::::::::::::
+
+
+I en annen aritmetisk følge $\{b_n\}$ er $b_{100} = 400$ 
+
+
+:::::::::::::{part} c
+Finn summen
+
+$$
+b_1 + b_2 + \ldots + b_{199}
+$$
+
+:::::{answer}
+$$
+b_1 + b_2 + \ldots + b_{100} + \ldots + b_{199} = 79600
 $$
 
 ::::{solution}
 Vi har at 
 
 $$
-S = \sum_{n = 1}^{20} a_n = a_1 + a_2 + \ldots + a_{20}
+b_{100} = \dfrac{b_1 + b_{199}}{2} = \dfrac{b_{2} + b_{198}}{2} = \cdots = \dfrac{b_{99} + b_{101}}{2}
 $$
 
-Vi vet at det første leddet er $a_1 = 2$. Det siste leddet blir:
+Dermed er 
 
 $$
-a_{20} = 3 \cdot 20 - 1 = 60 - 1 = 59
+\begin{align*}
+b_1 + b_2 + \ldots + b_{100} + \ldots + b_{199} &= 199 b_{100} = 199 \cdot 400 = 79600
+\end{align*}
 $$
-
-Summen av rekka er derfor
-
-$$
-S = \dfrac{a_1 + a_{20}}{2} \cdot 20 = \dfrac{2 + 59}{2} \cdot 20 = \dfrac{61}{2} \cdot 20 = 61 \cdot 10 = 610
-$$
-
 ::::
+
 :::::
 
 :::::::::::::
 
-En annen rekke $R$ er gitt ved 
 
-$$
-R = \sum_{n = 1}^{10} a_{2n}
-$$
-
-:::::::::::::{part} c
-Finn $R$.
-
-
-:::::{answer}
-$$
-R = 320
-$$
-
-::::{solution}
-Rekka $R$ kan skrives om til
-
-$$
-R = \sum_{n=1}^{10} a_{2n} = a_2 + a_4 + a_6 + \ldots + a_{18} + a_{20}
-$$
-
-Rekka består av $10$ ledd, der det siste leddet er $a_{20} = 59$ og det første leddet er
-
-$$
-a_2 = 3 \cdot 2 - 1 = 6 - 1 = 5
-$$
-
-Summen av rekka blir derfor
-
-$$
-R = \dfrac{a_2 + a_{20}}{2} \cdot 10 = \dfrac{5 + 59}{2} \cdot 10 = \dfrac{64}{2} \cdot 10 = 32 \cdot 10 = 320
-$$
-
-::::
-:::::
-
-
-:::::::::::::
 
 :::::::::::::::
 
@@ -897,100 +912,6 @@ $$
 
 
 :::::::::::::::{exercise} Oppgave 9
-I en aritmetisk følge $\{a_n\}$ er
-
-$$
-a_1 + a_3 + a_5 = 30 \and a_5 = 14
-$$
-
-:::::::::::::{part} a
-Finn $a_1$.
-
-
-:::::{answer}
-$$
-a_1 = 6
-$$
-
-::::{solution}
-Leddet $a_3$ ligger midt mellom $a_1$ og $a_5$ i følgen $\{a_n\}$ slik at 
-
-$$
-a_3 = \dfrac{a_1 + a_5}{2} \liff 2a_3 = a_1 + a_5
-$$
-
-Det betyr at
-
-$$
-a_1 + a_3 + a_5 = 30
-$$
-
-$$
-3a_3 = 30
-$$
-
-$$
-a_3 = 10
-$$
-
-Leddet $a_5 = 14$ som betyr at $a_5 - a_3 = 14 - 10 = 4$. Differansen $a_3 - a_1$ må også være lik $4$ som betyr at 
-
-$$
-a_1 = a_3 - 4 = 10 - 4 = 6
-$$
-
-
-::::
-:::::
-
-
-:::::::::::::
-
-En rekke $S$ er gitt ved 
-
-$$
-S = a_1 + a_2 + a_3 + \ldots + a_{50}
-$$
-
-:::::::::::::{part} b
-Bestem $S$.
-
-
-:::::{answer}
-$$
-S = 2750
-$$
-
-::::{solution}
-Vi har at startleddet er $a_1 = 6$. Differansen i følgen blir halvparten av differansen $a_3 - a_1 = 4$, så derfor er $d = 2$. Formelen for det $n$-te leddet er da
-
-$$
-a_n = 6 + 2(n - 1) = 6 + 2n - 2 = 2n + 4
-$$
-
-Det siste leddet i rekka blir da
-
-$$
-a_{50} = 2 \cdot 50 + 4 = 100 + 4 = 104
-$$
-
-Summen av rekka blir derfor
-
-$$
-S = \dfrac{a_1 + a_{50}}{2} \cdot 50 = \dfrac{6 + 104}{2} \cdot 50 = \dfrac{110}{2} \cdot 50 = 55 \cdot 50 = 2750
-$$
-
-::::
-:::::
-
-
-:::::::::::::
-
-:::::::::::::::
-
-
-
-:::::::::::::::{exercise} Oppgave 10
 I en aritmetisk følge $\{a_n\}$ er
 
 $$
@@ -1092,7 +1013,7 @@ Altså er det $20$ ledd i rekka.
 ---
 
 
-:::::::::::::::{exercise} Oppgave 11
+:::::::::::::::{exercise} Oppgave 10
 I en aritmetisk følge $\{a_n\}$ er
 
 $$
@@ -1183,7 +1104,7 @@ $$
 
 
 
-:::::::::::::::{exercise} Oppgave 12
+:::::::::::::::{exercise} Oppgave 11
 En rekke er gitt ved 
 
 $$
@@ -1297,140 +1218,5 @@ $$
 
 
 :::::::::::::
-
-:::::::::::::::
-
-
----
-
-
-:::::::::::::::{exercise} Oppgave 13
-I en aritmetisk følge $\{a_n\}$ er $a_3 = 8$.
-
-
-:::::::::::::{part} a
-Finn summen
-
-$$
-a_1 + a_3 + a_5
-$$
-
-:::::{answer}
-
-$$
-a_1 + a_3 + a_5 = 24
-$$
-
-::::{solution}
-Leddet $a_3$ ligger midt mellom $a_1$ og $a_5$, så dermed er 
-
-$$
-\dfrac{a_1 + a_5}{2} = a_3 \liff a_1 + a_5 = 2a_3
-$$
-
-Dermed blir summen 
-
-$$
-\begin{align*}
-a_1 + a_3 + a_5 &= (a_1 + a_5) + a_3 \\
-\\
-&= 2a_3 + a_3 \\
-\\
-&= 3a_3 \\
-\\
-&= 3 \cdot 8 \\
-\\
-&= 24
-\end{align*}
-$$
-::::
-
-
-:::::
-
-:::::::::::::
-
-
-
-:::::::::::::{part} b
-Finn summen
-
-$$
-a_1 + a_2 + a_3 + a_4 + a_5
-$$
-
-
-:::::{answer}
-$$
-a_1 + a_2 + a_3 + a_4 + a_5 = 40
-$$
-
-::::{solution}
-Vi har at 
-* gjennomnsittet av $a_1$ og $a_5$ er lik $a_3$. 
-* gjennomsnittet av $a_2$ og $a_4$ er lik $a_3$. 
-
-Da får vi at
-
-$$
-a_1 + a_5 = 2a_3 \and a_2 + a_4 = 2a_3
-$$
-
-Dermed blir summen 
-
-$$
-a_1 + a_2 + a_3 + a_4 + a_5 = 5a_3 = 5 \cdot 8 = 40
-$$
-::::
-:::::
-
-
-:::::::::::::
-
-
-I en annen aritmetisk følge $\{b_n\}$ er $b_{5} = 20$ 
-
-
-:::::::::::::{part} c
-Finn 
-
-$$
-b_1 + b_2 + \ldots + b_9
-$$
-
-:::::{answer}
-$$
-b_1 + b_2 + \ldots + b_9 = 180
-$$
-
-::::{solution}
-Vi har at 
-* gjennomnittet av $b_1$ og $b_9$ er lik $b_5$.
-* gjennomnittet av $b_2$ og $b_8$ er lik $b_5$.
-* gjennomnittet av $b_3$ og $b_7$ er lik $b_5$.
-* gjennomnittet av $b_4$ og $b_6$ er lik $b_5$.
-
-Alle disse gir et bidrag $2b_5$ til summen, som betyr at
-
-$$
-\begin{align*}
-b_1 + b_2 + \ldots + b_9 &= (b_1 + b_9) + (b_2 + b_8) + (b_3 + b_7) + (b_4 + b_6) + b_5 \\
-\\
-&= 2b_5 + 2b_5 + 2b_5 + 2b_5 + b_5 \\
-\\
-&= 9b_5 \\
-\\
-&= 9 \cdot 20 \\
-\\
-&= 180
-\end{align*}
-$$
-::::
-
-:::::
-
-:::::::::::::
-
-
 
 :::::::::::::::
