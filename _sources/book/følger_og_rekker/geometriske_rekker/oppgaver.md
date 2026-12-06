@@ -153,7 +153,7 @@ $$
 En geometrisk følge $\{b_n\}$ er gitt ved den rekursive formelen
 
 $$
-b_{n + 1} = (-2) \cdot b_n \qder b_1 = \dfrac{1}{4}
+b_{n + 1} = -2 \cdot b_n \qder b_1 = \dfrac{1}{4}
 $$
 
 Finn de $5$ første leddene i følgen.
@@ -220,36 +220,33 @@ $$
 En geometrisk rekke er gitt ved 
 
 $$
-S = 4 + 2 + 1 + \frac{1}{2} + \ldots + \dfrac{1}{128}
+S = 1 + 2 + 4 + 8 + \ldots + 4096
 $$
 
 Finn summen av rekka.
 
-
 :::::{answer}
 $$
-S = \dfrac{1023}{128}
+S = 8191
 $$
 
+
 ::::{solution}
-Det første leddet i rekka er $a_1 = 4$ og det siste er $a_n = \dfrac{1}{128}$. Vi kan se at kvotienten er $k = 1/2$ siden hvert ledd alltid er halvparten av det forrige leddet. Dermed er summen av rekka gitt ved
+Vi har at $a_1 = 1$, $k = 2$ og $a_n = 4096$. Da får vi at 
 
 $$
 \begin{align*}
-S &= \dfrac{a_1 - a_n\cdot k}{1 - k} = \dfrac{4 - \dfrac{1}{128}\cdot \dfrac{1}{2}}{1 - \dfrac{1}{2}} \\
+S &= \dfrac{a_1 - a_n \cdot k}{1 - k} \\
 \\
-&= \dfrac{4 - \dfrac{1}{256}}{1/2} \\
+&= \dfrac{1 - 4096 \cdot 2}{1 - 2} \\
 \\
-&= 2 \cdot \left(4 - \dfrac{1}{256}\right) \\
+&= \dfrac{1 - 8192}{-1} \\
 \\
-&= 8 - \dfrac{1}{128} \\
-\\
-&= \dfrac{1023}{128}
+&= 8191
 \end{align*}
 $$
 ::::
 :::::
-
 
 :::::::::::::
 
@@ -259,7 +256,7 @@ $$
 En geometrisk rekke er gitt ved 
 
 $$
-R = 1 - 2 + 4 - 8 + \ldots + 1024
+R = 1 - 2 + 4 - 8 + \ldots + 4096
 $$
 
 
@@ -268,74 +265,37 @@ Bestem summen av rekka.
 
 :::::{answer}
 $$
-R = 683
+R = 2731
 $$
 
-::::{solution}
-Det første leddet er $a_1 = 1$ og det siste er $a_n = 1024$. Kvotienten i rekka er $k = -2$ siden hvert ledd alltid er dobbelt så stort som det forrige, men med motsatt fortegn. 
 
-Summen av rekka er da 
+::::{solution}
+Vi har at 
+
+$$
+a_1 = 1 \and a_n = 4096 \and k = -2
+$$
+
+Da får vi at 
+
 
 $$
 \begin{align*}
-R &= 1 - 2 + 4 - 8 + \ldots + 1024 \\
+R &= \dfrac{a_1 - a_n \cdot k}{1 - k} \\ 
 \\
-&= \dfrac{a_1 - a_n \cdot k}{1 - k} = \dfrac{1 - 1024 \cdot (-2)}{1 - (-2)} \\
+&= \dfrac{1 - 4096 \cdot (-2)}{1 - (-2)} \\
 \\
-&= \dfrac{1 + 2048}{3} \\
+&= \dfrac{1 + 8192}{3} \\
 \\
-&= \dfrac{2049}{3} \\
+&= \dfrac{8193}{3} \\
 \\
-&= 683
+&= 2731
 \end{align*}
 $$
+
 ::::
+
 :::::
-
-:::::::::::::
-
-
-
-:::::::::::::{part} c
-En geometrisk rekke er gitt ved 
-
-$$
-L = 1 - \dfrac{1}{2} + \dfrac{1}{4} - \dfrac{1}{8} + \ldots - \dfrac{1}{512}
-$$
-
-Finn summen av rekka.
-
-
-:::::{answer}
-$$
-L = \dfrac{341}{256}
-$$
-
-::::{solution}
-Det første leddet er $a_1 = 1$ og det siste er $a_n = -1/512$. Kvotienten i rekka er $k = -1/2$ siden hvert ledd alltid er halvparten av det forrige og fortegnet alternerer. 
-
-Summen av rekka er da 
-
-$$
-\begin{align*}
-L &= 1 - \dfrac{1}{2} + \dfrac{1}{4} - \dfrac{1}{8} + \ldots - \dfrac{1}{512} \\
-\\
-&= \dfrac{a_1 - a_n \cdot k}{1 - k} = \dfrac{1 - \left(-\dfrac{1}{512}\right) \cdot \left(-\dfrac{1}{2}\right)}{1 - \left(-\dfrac{1}{2}\right)} \\
-\\
-&= \dfrac{1 - \dfrac{1}{1024}}{3/2} \\
-\\
-&= \dfrac{2}{3} \cdot \left(1 - \dfrac{1}{1024}\right) \\
-\\
-&= \dfrac{2}{3} \cdot \dfrac{1023}{1024} \\
-\\
-&= \dfrac{682}{512} \\
-\\
-&= \dfrac{341}{256}
-\end{align*}
-$$
-::::
-:::::
-
 
 :::::::::::::
 
@@ -480,7 +440,7 @@ $$
 Leddene i en geometrisk følge $\{a_n\}$ er definert av rekursjonsformelen
 
 $$
-a_{n + 1} = \dfrac{a_n}{3} \qder a_1 = 9.
+a_{n + 1} = \dfrac{a_n}{3} \qder a_1 = 12.
 $$
 
 
@@ -490,14 +450,14 @@ Bestem en formel for $a_n$.
 
 :::::{answer}
 $$
-a_n = 9 \cdot \left(\dfrac{1}{3}\right)^{n - 1} \qfor n = 1, 2, 3, \ldots
+a_n = 12 \cdot \left(\dfrac{1}{3}\right)^{n - 1} \qfor n = 1, 2, 3, \ldots
 $$
 
 ::::{solution}
-Startleddet er $a_1 = 9$. Kvotienten kan vi se fra rekursjonsformelen er $k = 1/3$. Dermed er formelen for det $n$-te leddet
+Startleddet er $a_1 = 12$. Kvotienten kan vi se fra rekursjonsformelen er $k = 1/3$. Dermed er formelen for det $n$-te leddet
 
 $$
-a_n = a_1 \cdot k^{n - 1} = 9 \cdot \left(\dfrac{1}{3}\right)^{n - 1} \qfor n = 1, 2, 3, \ldots
+a_n = a_1 \cdot k^{n - 1} = 12 \cdot \left(\dfrac{1}{3}\right)^{n - 1} \qfor n = 1, 2, 3, \ldots
 $$
 ::::
 :::::
@@ -514,14 +474,14 @@ $$
 
 :::::{answer}
 $$
-S = \dfrac{27}{2}
+S = 18
 $$
 
 ::::{solution}
-Rekka er en uendelig geometrisk rekke med startledd $a_1 = 9$ og kvotient $k = 1/3$. Dermed er summen av rekka gitt ved
+Rekka er en uendelig geometrisk rekke med startledd $a_1 = 12$ og kvotient $k = 1/3$. Dermed er summen av rekka gitt ved
 
 $$
-S = \dfrac{a_1}{1 - k} = \dfrac{9}{1 - 1/3} = \dfrac{9}{2/3} = \dfrac{9 \cdot 3}{2} = \dfrac{27}{2}
+S = \dfrac{a_1}{1 - k} = \dfrac{12}{1 - 1/3} = \dfrac{12}{2/3} = \dfrac{12 \cdot 3}{2} = 18
 $$
 ::::
 :::::
@@ -554,13 +514,13 @@ $a_1 = 8$
 Formelen for det $n$-te leddet er 
 
 $$
-a_n = ak^{n - 1}
+a_n = a_1 k^{n - 1}
 $$
 
 Det betyr at 
 
 $$
-\dfrac{a_5}{a_2} = \dfrac{ak^4}{ak} = k^3
+\dfrac{a_5}{a_2} = \dfrac{a_1 k^4}{a_1 k} = k^3
 $$
 
 Vi har at dette forholdstallet skal være lik $1/8$, så da er
@@ -1201,112 +1161,118 @@ $$
 :::::::::::::::
 
 
----
 
+---
 
 
 :::::::::::::::{exercise} Oppgave 9
-
-:::{cas-popup}
----
-layout: sidebar
----
-:::
-
-
-
-Anna skal sette inn penger på en sparekonto som gir $3\%$ rente per år. 
-
-Hun satt inn sitt første beløp på $30~000$ kr 1.januar 2026. Hun setter inn $30~000$ kr på starten av hvert år.
-
-Hvor stort er sparebeløpet til Anna 31. desember 2035?
-
-
-
-
-
-:::::::::::::::
-
-
----
-
-
-
-:::::::::::::::{exercise} Oppgave 10
-:::{cas-popup}
----
-layout: sidebar
----
-:::
-
-:::{hint} Hvordan fungerer nedbetaling av lån egentlig?
-Vanligvis når man tar opp et lån, så tar man opp et **annuitetslån**. Dette betyr at man betaler et fast beløp hvert år som vi kaller for et **terminbeløp**.
-
-Du kan tenke på å tilbakebetale lånet som at du skal ha to kontoer:
-
-1. En konto der lånebeløpet vokser med $5\%$ rente per år.
-2. En "sparekonto" der du setter inn terminbeløp. Dette "sparebeløpet" vokser med samme rente per år, på $5\%$.
-
-Målet er at etter 20 år, så er beløpet på de to kontoene like store. Da har Anna betalt tilbake hele lånet.
-:::
-
-Anna skal ta opp et lån på $2~000~000~\mathrm{kr}$ for å kjøpe en bolig. 
-
-Anna skal tilbakebetale lånet på $20$ år med en fast årlig innbetaling $x$ som kalles for et **terminbeløp**. Lånet har en rente på $5\%$ per år. 
-
-Anna betaler inn det første terminbeløpet etter ett år fra hun tar opp lånet.
-
-:::::::::::::{part} a
-
-Forklar at for å finne terminbeløpet, kan man sette opp likningen nedenfor:
+En følge $\{a_n\}$ er gitt ved 
 
 $$
-2~000~000 \cdot 1.05^{20} = x + 1.05x + 1.05^2x + \ldots + 1.05^{19}x
+2, 6, 14, 30, 62, \ldots
+$$
+
+
+Følgen $\{d_n\}$ er gitt ved differansene mellom hvert naboledd i $\{a_n\}$, altså $d_n = a_{n + 1} - a_n$.
+
+:::::::::::::{part} a
+Bestem et uttrykk for $d_n$.
+
+
+:::::{answer}
+$$
+d_n = 2^{n + 1} \qfor n = 1, 2, 3, \ldots
 $$
 
 
 ::::{solution}
-Lånet vokser med $5\%$ hver år i 20 år, så etter 20 år vil lånet ha vokst til $2~000~000 \cdot 1.05^{20}$.
-
-Samtidig så betaler Anna inn et fast terminbeløp $x$ hver år i 20 år, der det første beløpet er etter ett år. Da vil hennes innbetalinger vokse med samme rente på $5\%$ per år. Da er den samlede verdien av innbetalingene til Anna etter 20 år gitt ved: 
+Vi har at differansene er 
 
 $$
-S = \underbrace{x}_{\text{siste innbetaling}} + 1.05x + 1.05^2x + \ldots + \underbrace{1.05^{19}x}_{\text{første innbetaling}}
+\begin{align*}
+d_1 &= a_2 - a_1 = 6 - 2 = 4 \\
+\\
+d_2 &= a_3 - a_2 = 14 - 6 = 8 \\
+\\
+d_3 &= a_4 - a_3 = 30 - 14 = 16 \\
+\\
+d_4 &= a_5 - a_4 = 62 - 30 = 32 \\
+\end{align*}
 $$
 
-Dette er en geometrisk rekke med startledd $x$ og kvotient $k = 1.05$. 
+Dette er starten på følgen
+
+$$
+\{d_n\} = 4, 8, 16, 32, \ldots
+$$
+
+som er en geometrisk følge med startledd $d_1 = 4$ og kvotient $k = 2$. Dermed får vi
+
+$$
+d_n = 4 \cdot 2^{n - 1} = 2^2 \cdot 2^{n - 1} = 2^{n + 1}
+$$
 ::::
 
+
+:::::
 
 :::::::::::::
 
 
 :::::::::::::{part} b
-Finn terminbeløpet Anna må betale.
+Bestem en rekursjonsformel for følgen $\{a_n\}$.
+
 
 :::::{answer}
 $$
-x \approx 173764.5~\mathrm{kr}
+a_{n + 1} = a_n + 2^{n + 1}  \qfor n = 1, 2, 3, \ldots \qog a_1 = 2
 $$
+
+
 ::::{solution}
-Anna sine innbetalinger er en geometrisk rekke med startledd $x$ og kvotient $k = 1.05$. Dermed vil summen av innbetalingene hennes være gitt ved
+Vi har at 
 
 $$
-S(x) = x \cdot \dfrac{1 - 1.05^{20}}{1 - 1.05}
+a_{n + 1} = a_n + d_n = a_n + 2^{n + 1} \qfor n = 1, 2, 3, \ldots \qog a_1 = 2
+$$
+::::
+
+
+:::::
+
+:::::::::::::
+
+
+:::::::::::::{part} c
+Bestem en eksplisitt formel for $a_n$.
+
+:::::{answer}
+$$
+a_n = 2^{n + 1} - 2
 $$
 
-Vi setter $S(x) = 2~000~000 \cdot 1.05^{20}$ og løser for $x$ med CAS:
+::::{solution}
+For å få det $n$-te leddet, må vi summere opp differansene som må legges til på $a_1$. Vi kan se et mønster ved å bruke rekursjonsformelen:
 
-:::{figure} ./figurer/oppgaver/oppgave_10/b/sol.png
----
-class: no-click, adaptive-figure
-width: 80%
----
-:::
+$$
+\begin{align*}
+a_2 &= a_1 + d_1 = 2 + 2^2 \\
+\\
+a_3 &= a_2 + d_2 = 2 + 2^2 + 2^3 \\
+\\
+a_4 &= a_3 + d_3 = 2 + 2^2 + 2^3 + 2^4 \\ 
+\\
+\vdots& \quad\quad \quad \vdots \quad \quad \quad \vdots \\
+\\
+a_n &= a_{n-1} + d_{n-1} = 2 + 2^2 + 2^3 + \cdots + 2^n
+\end{align*}
+$$
 
-Altså finner vi at terminbeløpet Anna må betale er omtrent $173764.5~\mathrm{kr}$.
+Dette er summen av en geometrisk rekke med startledd lik $2$, kvotient $k = 2$ og sluttledd lik $2^n$. Dermed er $a_n$ gitt ved 
 
-
+$$
+a_n = \dfrac{2 - 2^n \cdot 2}{1 - 2} = \dfrac{2 - 2^{n + 1}}{-1} = 2^{n + 1} - 2
+$$
 ::::
 :::::
 
@@ -1315,3 +1281,92 @@ Altså finner vi at terminbeløpet Anna må betale er omtrent $173764.5~\mathrm{
 
 :::::::::::::::
 
+
+
+---
+
+
+:::::::::::::::{exercise} Oppgave 10
+En følge $\{a_n\}$ er gitt ved 
+
+$$
+4, 10, 22, 46, 94, \ldots
+$$
+
+Bestem et uttrykk for $a_n$.
+
+
+:::::{answer}
+$$
+a_n = 3 \cdot 2^{n} - 2
+$$
+
+::::{solution}
+Vi har at differansene $\{d_n\}$ i følgen er en egen følge gitt ved 
+
+$$
+\begin{align*}
+d_1 &= a_2 - a_1 = 10 - 4 = 6 \\
+\\
+d_2 &= a_3 - a_2 = 22 - 10 = 12 \\
+\\
+d_3 &= a_4 - a_3 = 46 - 22 = 24 \\
+\\
+d_4 &= a_5 - a_4 = 94 - 46 = 48 \\
+\end{align*}
+$$
+
+Differansene danner en geometrisk følge med startledd $d_1 = 6$ og kvotient $k = 2$. Dermed kan vi skrive 
+
+$$
+d_n = 6 \cdot 2^{n - 1} \qfor n = 1, 2, 3, \ldots
+$$
+
+Vi kan da finne en rekursjonsformel for følgen $\{a_n\}$:
+
+$$
+a_{n + 1} = a_n + d_n = a_n + 6 \cdot 2^{n - 1} \qfor n = 1, 2, 3, \ldots
+$$
+
+For å finne en eksplisitt formel for $a_n$, må vi summere opp differansene som legges til på $a_1$:
+
+$$
+\begin{align*}
+a_2 &= a_1 + d_1 = 4 + 6 \\
+\\
+a_3 &= a_2 + d_2 = 4 + 6 + 6 \cdot 2 \\
+\\
+a_4 &= a_3 + d_3 = 4 + 6 + 6 \cdot 2 + 6 \cdot 2^2 \\
+\\
+a_5 &= a_4 + d_4 = 4 + 6 + 6 \cdot 2 + 6 \cdot 2^2 + 6 \cdot 2^3
+\\
+\vdots& \quad\quad \quad \vdots \quad \quad \quad \vdots
+\\
+a_n &= a_{n-1} + d_{n-1} = 4 + \underbrace{6 + 6 \cdot 2 + \cdots + 6 \cdot 2^{n-2}}_{\text{geometrisk rekke}}
+\end{align*}
+$$
+
+Vi ser at $a_n$ er $a_1$ pluss summen av en geometrisk rekke med startledd lik $6$, kvotient $2$ og sluttledd lik $6 \cdot 2^{n - 2}$. Dermed er 
+
+
+$$
+\begin{align*}
+a_n &= 4 + \dfrac{6 - 6 \cdot 2^{n - 2} \cdot 2}{1 - 2} \\
+\\
+&= 4 + \dfrac{6 - 6 \cdot 2^{n - 1}}{-1} \\
+\\
+&= 4 + 6 \cdot 2^{n - 1} - 6 \\
+\\
+&= 6 \cdot 2^{n - 1} - 2 \\
+\\
+&= 3 \cdot 2^n - 2
+\end{align*}
+$$
+
+
+
+::::
+
+:::::
+
+:::::::::::::::
